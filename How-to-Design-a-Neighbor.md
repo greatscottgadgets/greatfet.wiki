@@ -42,4 +42,4 @@ Headers J1 and J2 each have two rows of 20 pins with 0.1 inch pin pitch and row 
 
 The west mounting holes are 1.6 inches apart while the east mounting holes are 1.8 inches apart.  The holes should be drilled to a diameter of 0.126 inches.  The east mounting holes are in line with the center lines of J1 and J2 and are 1.2 inches from the center of J1 and J2.  The west mounting holes are similarly positioned but are each offset by 0.1 inches making them 0.2 inches closer together.  The mounting holes have a keep-out area with a radius of 0.12 inches.
 
-The north and south PCB edges are straight and are 2.1 inches apart.  The west and east edges are curved and are approximately 2.7 inches apart.  The radius of curvature is 4 inches.  The west edge is convex.  The right edge is concave.  The four corners are rounded with a radius of 0.15 inches.
+The north and south PCB edges are straight and are 2.1 inches apart.  The west and east edges are curved and are approximately 2.7 inches apart.  The radius of curvature is 4 inches.  The west edge is convex.  The east edge is concave.  The four corners are rounded with a radius of 0.15 inches.
