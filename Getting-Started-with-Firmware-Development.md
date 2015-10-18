@@ -9,3 +9,5 @@ There are two things working so far:
 2. blinky was modified to exercise all four LEDs and was installed in the flash.
 
 You will need to be familiar with the [firmware recovery procedure](https://github.com/mossmann/hackrf/wiki/Updating-Firmware#recovering-the-spi-flash-firmware) in order to use this method of installing to SPI flash.  There are other pages on the [HackRF wiki](https://github.com/mossmann/hackrf/wiki) that could be helpful to you, especially [Firmware Development Setup](https://github.com/mossmann/hackrf/wiki/Firmware-Development-Setup).
+
+**important:** The HackRF firmware is useful for initial bring-up and hardware testing, but it is only a temporary solution.  It is not what I want to use as a framework for GreatFET firmware going forward.  Instead, I propose using Jared's PortaPack firmware (based on ChibiOS) as the basis for GreatFET firmware.  The major hurdle there will be the need to port the HackRF USB stack to ChibiOS.
