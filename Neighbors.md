@@ -1,12 +1,13 @@
 # already designed
 
-* begonia: a GIMME for GreatFET
-* crocus: nRF24L01+
-* daffodil: through-hole prototyping
+* [Begonia](Begonia): a GIMME for GreatFET
+* [Crocus](Crocus): nRF24L01+
+* [Daffodil](Daffodil): through-hole prototyping
 
 # in progress
 
 * dual 10/100 (LAN tap)
+* IR
 
 # rough ideas
 
@@ -19,7 +20,6 @@
 * cc13xx
 * ADF7242
 * dual CAN
-* IR
 * DTMF
 * NFC/RFID
 * DPA
