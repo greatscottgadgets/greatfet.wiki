@@ -16,21 +16,6 @@ Features:
 
 GreatFET is designed to provide a significant step up in capabilities from GoodFET while making the design manufacturable at a lower cost than GoodFET.  In addition to being designed for automated assembly, it can be hand-assembled with a soldering iron, though it is a more complicated assembly than GoodFET.  An important similarity to GoodFET is that GreatFET has a USB bootloader in ROM, so it is possible to build a board by hand and install firmware onto it without the need of any external programming hardware.
 
-## J5 (JTAG) Pinout
-
-Pin|Symbol    |Notes          |U1 Pin
----|----------|---------------|------
-1  |VCC       |3.3 V          |      
-2  |TMS/SWDIO |               |30    
-3  |GND       |               |      
-4  |TCK/SWDCLK|pull-up        |27    
-5  |GND       |               |      
-6  |TDO/SWO   |pull-up        |31    
-7  |          |not connected  |      
-8  |TDI       |               |26    
-9  |GND       |               |      
-10 |RESET#    |pull-up, button|128   
-
 ## J1 (NEIGHBOR1) Pinout
 
 Pin|Symbol|Special Function|Notes    |U1 Pin|GPIO |U0 |U1 |U2  |EMC        |SGPIO|ENET      |CAN1|SSP0|SSP1|I2S0           |I2S1  |USB0     |USB1     |SD   |MISC   |PWM  |TIMER  |SCT     
@@ -120,3 +105,43 @@ Pin|Symbol  |Special Function|Notes            |U1 Pin|GPIO |U0  |U1 |U2 |U3  |E
 38 |P3_6    |                |                 |122   |0[6] |    |   |   |    |           |     |    |    |    |MISO|SSEL, MISO|    |MISO |                                |      |    |    |         |    |   |        |                  |     |       |        
 39 |I2C0_SDA|                |pull-up          |93    |     |    |   |   |    |           |     |    |    |    |    |          |    |     |                                |      |SDA |    |         |    |   |        |                  |     |       |        
 40 |I2C0_SCL|                |pull-up          |92    |     |    |   |   |    |           |     |    |    |    |    |          |    |     |                                |      |SCL |    |         |    |   |        |                  |     |       |        
+
+## J5 (JTAG) Pinout
+
+Pin|Symbol    |Notes          |U1 Pin
+---|----------|---------------|------
+1  |VCC       |3.3 V          |      
+2  |TMS/SWDIO |               |30    
+3  |GND       |               |      
+4  |TCK/SWDCLK|pull-up        |27    
+5  |GND       |               |      
+6  |TDO/SWO   |pull-up        |31    
+7  |          |not connected  |      
+8  |TDI       |               |26    
+9  |GND       |               |      
+10 |RESET#    |pull-up, button|128   
+
+## J7 (BONUS_ROW) Pinout
+
+Pin|Symbol       |Special Function|Notes          |U1 Pin|GPIO |U0  |U2  |U3  |EMC    |I2S0  |ADC     |PWM    |TIMER  |SCT    
+---|-------------|----------------|---------------|------|-----|----|----|----|-------|------|--------|-------|-------|-------
+1  |GND          |                |               |      |     |    |    |    |       |      |        |       |       |       
+2  |P6_4         |                |               |80    |3[3] |TXD |    |    |CAS#   |      |        |       |       |CTIN_6 
+3  |P6_5         |                |               |82    |3[4] |RXD |    |    |RAS#   |      |        |       |       |CTOUT_6
+4  |ADC0_5/ADC1_5|                |               |144   |     |    |    |    |       |      |0_5, 1_5|       |       |       
+5  |ADC0_2/ADC1_2|                |               |143   |     |    |    |    |       |      |0_2, 1_2|       |       |       
+6  |P2_9         |boot mode       |pull-down      |102   |1[10]|    |    |BAUD|A0     |      |        |       |       |CTOUT_3
+7  |P2_12        |                |               |106   |1[12]|    |UCLK|    |A3     |      |        |       |       |CTOUT_4
+8  |P2_13        |                |               |108   |1[13]|    |DIR |    |A4     |      |        |       |       |CTIN_4 
+9  |RTC_ALARM    |                |               |129   |     |    |    |    |       |      |        |       |       |       
+10 |GND          |                |               |      |     |    |    |    |       |      |        |       |       |       
+11 |RESET#       |                |pull-up, button|128   |     |    |    |    |       |      |        |       |       |       
+12 |VBAT         |                |               |127   |     |    |    |    |       |      |        |       |       |       
+13 |P2_11        |                |               |105   |1[11]|    |RXD |    |A2     |      |        |       |       |CTOUT_5
+14 |P2_10        |                |               |104   |0[14]|    |TXD |    |A1     |      |        |       |       |CTOUT_2
+15 |P6_10        |                |               |100   |3[6] |    |    |    |DQMOUT1|      |        |MCABORT|       |       
+16 |P6_9         |                |               |97    |3[5] |    |    |    |DYCS0# |      |        |       |T2_MAT2|       
+17 |P6_2         |                |               |78    |3[1] |DIR |    |    |CKEOUT1|RX_SDA|        |       |T2_CAP1|       
+18 |P6_1         |                |               |74    |3[0] |UCLK|    |    |DYCS1# |RX_WS |        |       |T2_CAP0|       
+19 |GND          |                |               |      |     |    |    |    |       |      |        |       |       |       
+20 |VCC          |                |3.3 V          |      |     |    |    |    |       |      |        |       |       |       
