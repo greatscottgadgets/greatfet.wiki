@@ -28,18 +28,12 @@ Last, orient any major text in the same way as the title text on GreatFET.
 
 # Making Your Neighbor Extra-neighborly
 
-An extra-neighborly header is stackable and allows the user maximum flexibility and hackability.  Even if you haven't thought of an application that would require stacking of your neighbor with other neighbors, install stackable headers if you can.
+An extra-neighborly neighbor is stackable and allows the user maximum flexibility and hackability.  Even if you haven't thought of an application that would require stacking of your neighbor with other neighbors, install stackable headers if you can.
 
 Unfortunately not all neighbors will be electrically compatible with each other even if they fit together mechanically, but there are some things you can do to maximize compatibility.
 
-If you have an option to use I2C as the primary interface to your neighbor, use it and configure your neighbor with an I2C address that is unused by other neighbors.  [Register](I2C-Registry) your I2C address on this wiki.  If you can provide solderable jumpers or some other means for a user to reconfigure the I2C address on your neighbor, do so.  This could allow a user to solve unforeseen conflicts or to use multiple copies of your neighbor simultaneously.
+If you have an option to use I2C as the primary interface to your neighbor, use it and configure your neighbor with an I2C address that is unused by other neighbors.  [Register](I2C-Registry) your I2C address on this wiki.  If you can provide solderable jumpers or some other means for a user to reconfigure the I2C address on your neighbor, do so.  This could allow a user to solve unforeseen conflicts or to use multiple copies of your neighbor simultaneously.  See [Crocus](Crocus) for an example.
 
-If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  This can be an especially good option if you have other uses for an I/O expander.  If you need to use a GPIO pin for your chip select, add solderable jumpers or some other means for the user to change the chip select pin assignment in the event of a conflict.  Register your chip select pin on this wiki.  (TODO: We could use some pin recommendations.)
+Solder jumpers can also be used to provide alternative pin selections for any pin.  See [Begonia](Begonia) for an example.
 
-# Mechanical Specifications
-
-Headers J1 and J2 each have two rows of 20 pins with 0.1 inch pin pitch and row pitch.  J1 and J2 are parallel with centers 1.8 inches apart from each other.  They extend along the north (J2) and south (J1) edges of the board.  The bonus row (J7) is adjacent to J2 with pins 0.1 inch from J2's first row of pins.  Pin one is in the southwest corner of each header.
-
-The west mounting holes are 1.6 inches apart while the east mounting holes are 1.8 inches apart.  The holes should be drilled to a diameter of 0.126 inches.  The east mounting holes are in line with the center lines of J1 and J2 and are 1.2 inches from the center of J1 and J2.  The west mounting holes are similarly positioned but are each offset by 0.1 inches making them 0.2 inches closer together.  The mounting holes have a keep-out area with a radius of 0.12 inches.
-
-The north and south PCB edges are straight and are 2.1 inches apart.  The west and east edges are curved and are approximately 2.7 inches apart.  The radius of curvature is 4 inches.  The west edge is convex.  The east edge is concave.  The four corners are rounded with a radius of 0.15 inches.
+If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  See [Crocus](Crocus) for an example.
