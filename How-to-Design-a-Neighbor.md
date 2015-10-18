@@ -32,7 +32,7 @@ An extra-neighborly header is stackable and allows the user maximum flexibility 
 
 Unfortunately not all neighbors will be electrically compatible with each other even if they fit together mechanically, but there are some things you can do to maximize compatibility.
 
-If you have an option to use I2C as the primary interface to your neighbor, use it and configure your neighbor with an I2C address that is unused by other neighbors.  [Register](../I2C-Registry) your I2C address on this wiki.  If you can provide solderable jumpers or some other means for a user to reconfigure the I2C address on your neighbor, do so.  This could allow a user to solve unforeseen conflicts or to use multiple copies of your neighbor simultaneously.
+If you have an option to use I2C as the primary interface to your neighbor, use it and configure your neighbor with an I2C address that is unused by other neighbors.  [Register](I2C-Registry) your I2C address on this wiki.  If you can provide solderable jumpers or some other means for a user to reconfigure the I2C address on your neighbor, do so.  This could allow a user to solve unforeseen conflicts or to use multiple copies of your neighbor simultaneously.
 
 If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  This can be an especially good option if you have other uses for an I/O expander.  If you need to use a GPIO pin for your chip select, add solderable jumpers or some other means for the user to change the chip select pin assignment in the event of a conflict.  Register your chip select pin on this wiki.  (TODO: We could use some pin recommendations.)
 
