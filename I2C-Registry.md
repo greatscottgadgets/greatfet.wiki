@@ -8,6 +8,6 @@ address   | neighbor
 0x04-0x05 | reserved, different bus formats
 0x06-0x07 | reserved, future purposes
 0x08-0x0F | reserved, high speed master code
-0x40-0x41 | [Crocus](../Crocus)
+0x40-0x41 | [Crocus](Crocus)
 0xF0-0xF7 | reserved, 10-bit slave addressing
 0xFA-0xFF | reserved, future purposes
