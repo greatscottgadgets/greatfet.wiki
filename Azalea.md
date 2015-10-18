@@ -15,3 +15,18 @@ Features:
 * Unpopulated Cortex Debug Header (J5) for JTAG or SWD
 
 GreatFET is designed to provide a significant step up in capabilities from GoodFET while making the design manufacturable at a lower cost than GoodFET.  In addition to being designed for automated assembly, it can be hand-assembled with a soldering iron, though it is a more complicated assembly than GoodFET.  An important similarity to GoodFET is that GreatFET has a USB bootloader in ROM, so it is possible to build a board by hand and install firmware onto it without the need of any external programming hardware.
+
+## J5 (JTAG) Pinout
+
+|Pin|Symbol    |Notes          |U1 Pin|
+|---|----------|---------------|------|
+|1  |VCC|3.3 V |               |      |
+|2  |TMS/SWDIO |               |30    |
+|3  |GND       |               |      |
+|4  |TCK/SWDCLK|pull-up        |27    |
+|5  |GND       |               |      |
+|6  |TDO/SWO   |pull-up        |31    |
+|7  |          |not connected  |      |
+|8  |TDI       |               |26    |
+|9  |GND       |               |      |
+|10 |RESET#    |pull-up, button|128   |
