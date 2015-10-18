@@ -20,7 +20,7 @@ GreatFET is designed to provide a significant step up in capabilities from GoodF
 
 |Pin|Symbol    |Notes          |U1 Pin|
 |---|----------|---------------|------|
-|1  |VCC|3.3 V |               |      |
+|1  |VCC       |3.3 V          |      |
 |2  |TMS/SWDIO |               |30    |
 |3  |GND       |               |      |
 |4  |TCK/SWDCLK|pull-up        |27    |
