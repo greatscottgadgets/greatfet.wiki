@@ -49,6 +49,7 @@ Pin|Symbol|Special Function|Notes    |U1 Pin|GPIO |U0 |U1 |U2  |EMC        |SGPI
 27 |P5_6  |                |         |63    |2[15]|   |TXD|    |D10        |     |          |    |    |    |               |      |         |         |     |       |MCOB1|T1_MAT2|        
 28 |P1_15 |                |         |62    |0[2] |   |   |TXD |           |2    |RXD0      |    |    |    |               |      |         |         |     |       |     |T0_MAT1|        
 29 |P5_7  |                |         |65    |2[7] |   |RXD|    |D11        |     |          |    |    |    |               |      |         |         |     |       |     |T1_MAT3|        
+30 |P1_16 |                |         |64    |0[3] |   |   |RXD |           |3    |CRS, RX_DV|    |    |    |               |      |         |         |     |       |MCOA2|T0_MAT0|        
 31 |P1_18 |                |         |67    |0[13]|   |   |DIR |           |12   |TXD0      |RD  |    |    |               |      |         |         |     |       |     |T0_MAT3|        
 32 |P1_17 |                |         |66    |0[12]|   |   |UCLK|           |11   |MDIO      |TD  |    |    |               |      |         |         |     |       |     |T0_CAP3|        
 33 |P9_5  |                |         |69    |5[18]|TXD|   |    |           |3    |          |    |    |    |               |      |         |PPWR     |     |       |MCOA1|       |        
@@ -58,7 +59,6 @@ Pin|Symbol|Special Function|Notes    |U1 Pin|GPIO |U0 |U1 |U2  |EMC        |SGPI
 37 |P1_20 |                |         |70    |0[15]|   |   |    |           |13   |TXD1      |    |    |SSEL|               |      |         |         |     |       |     |T0_CAP2|        
 38 |P1_19 |                |         |68    |     |   |   |    |           |     |REF_CLK   |    |    |SCK |RX_MCLK        |TX_SCK|         |         |     |CLKOUT |     |       |        
 39 |P1_4  |                |         |47    |0[11]|   |   |    |BLS0#      |11   |          |    |    |MOSI|               |      |IND0     |         |VOLT1|       |     |       |CTOUT_9 
-39 |P1_16 |                |         |64    |0[3] |   |   |RXD |           |3    |CRS, RX_DV|    |    |    |               |      |         |         |     |       |MCOA2|T0_MAT0|        
 40 |P1_3  |                |         |44    |0[10]|   |   |    |OE#        |10   |          |    |    |MISO|               |      |IND1     |         |     |       |     |       |CTOUT_8 
 
 ## J2 (NEIGHBOR2) Pinout
