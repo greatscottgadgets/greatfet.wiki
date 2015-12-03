@@ -11,3 +11,6 @@ There are two things working so far:
 You will need to be familiar with the [firmware recovery procedure](https://github.com/mossmann/hackrf/wiki/Updating-Firmware#recovering-the-spi-flash-firmware) in order to use this method of installing to SPI flash.  There are other pages on the [HackRF wiki](https://github.com/mossmann/hackrf/wiki) that could be helpful to you, especially [Firmware Development Setup](https://github.com/mossmann/hackrf/wiki/Firmware-Development-Setup).
 
 **important:** The HackRF firmware is useful for initial bring-up and hardware testing, but it is only a temporary solution.  It is not what I want to use as a framework for GreatFET firmware going forward.  Instead, I propose using NuttX as the basis for GreatFET firmware.  We will need to test the NuttX USB stack and compare its performance to the HackRF USB stack.  If the HackRF USB stack performs better, I would like to port it to NuttX or use it to figure out how the NuttX stack can be improved.
+
+Dominic has started work on NuttX support for the hardware:
+[https://bitbucket.org/dominicgs/nuttx_boards](https://bitbucket.org/dominicgs/nuttx_boards)
