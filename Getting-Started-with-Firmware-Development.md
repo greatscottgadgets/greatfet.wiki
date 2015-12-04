@@ -12,5 +12,34 @@ You will need to be familiar with the [firmware recovery procedure](https://gith
 
 **important:** The HackRF firmware is useful for initial bring-up and hardware testing, but it is only a temporary solution.  It is not what I want to use as a framework for GreatFET firmware going forward.  Instead, I propose using NuttX as the basis for GreatFET firmware.  We will need to test the NuttX USB stack and compare its performance to the HackRF USB stack.  If the HackRF USB stack performs better, I would like to port it to NuttX or use it to figure out how the NuttX stack can be improved.
 
+## NuttX
+
 Dominic has started work on NuttX support for the hardware:
 [https://bitbucket.org/dominicgs/nuttx_boards](https://bitbucket.org/dominicgs/nuttx_boards)
+
+This is how I got his code to compile:
+
+    mkdir NuttX
+    cd NuttX
+    git clone https://bitbucket.org/patacongo/nuttx.git nuttx
+    git clone https://bitbucket.org/nuttx/apps.git apps
+    git clone https://bitbucket.org/nuttx/tools.git tools
+    cd nuttx
+    git submodule init
+    git submodule update
+    cd configs
+    git remote set-url origin https://bitbucket.org/dominicgs/nuttx_boards.git
+        (this probably isn't the best way to do this, but it worked for me)
+    git checkout master
+    git pull
+    cd ../tools
+    ./configure.sh greatfet/nsh
+    cd ../../tools/kconfig-frontends
+    ./configure --enable-mconf
+    make
+    sudo make install
+    cd ../../nuttx
+    make menuconfig
+        (shouldn't need to change anything but can look around and must exit)
+    make
+    configs/dfu.sh
