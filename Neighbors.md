@@ -8,6 +8,7 @@
 
 * dual 10/100 (LAN tap)
 * IR
+* CC1310
 
 # rough ideas
 
@@ -17,7 +18,6 @@
 * barcode
 * dual cc1101
 * cc12xx?
-* cc13xx
 * ADF7242
 * dual CAN
 * DTMF
