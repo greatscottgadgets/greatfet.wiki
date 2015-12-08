@@ -42,4 +42,4 @@ This is how I got his code to compile:
     make menuconfig
         (shouldn't need to change anything but can look around and must exit)
     make
-    configs/dfu.sh
+    configs/greatfet/scripts/dfu.sh 
