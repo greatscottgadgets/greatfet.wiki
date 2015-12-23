@@ -30,3 +30,4 @@
 * logic analyzer/TOAD/glitch
 * clock generator (for multi-HackRF)
 * RF power detector
+* ultrasound
