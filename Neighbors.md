@@ -20,6 +20,7 @@
 * cc12xx?
 * ADF7242
 * dual CAN
+* ODB-II ?
 * DTMF
 * NFC/RFID
 * DPA
