@@ -25,8 +25,9 @@
 * NFC/RFID
 * DPA
 * JTAG (like bus blaster and/or Black Magic Probe)
-* ICE40
-* AT86RF215
+* iCE40
+* AT86RF215 (SDR, would need small FPGA, maybe iCE40)
+* SX1257 (SDR, no FPGA needed)
 * SD card
 * logic analyzer/TOAD/glitch
 * clock generator (for multi-HackRF)
