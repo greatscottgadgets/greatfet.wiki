@@ -33,3 +33,4 @@
 * clock generator (for multi-HackRF)
 * RF power detector
 * ultrasound
+* USB Type-C sniffer
