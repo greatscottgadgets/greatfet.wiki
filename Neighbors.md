@@ -34,3 +34,4 @@
 * RF power detector
 * ultrasound
 * USB Type-C sniffer
+* triple 2.4 GHz GFSK receiver for monitoring Bluetooth LE advertising channels
