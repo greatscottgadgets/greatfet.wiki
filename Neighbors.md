@@ -8,7 +8,8 @@
 
 * dual 10/100 (LAN tap)
 * IR
-* CC1310
+* Edelweiss: CC1310
+* Foxglove: level shifter/logic analyzer/TOAD/glitch
 
 # rough ideas
 
@@ -24,12 +25,11 @@
 * DTMF
 * NFC/RFID
 * DPA
-* JTAG (like bus blaster and/or Black Magic Probe)
+* JTAG (like bus blaster and/or Black Magic Probe) (could be satisfied by Foxglove)
 * iCE40
 * AT86RF215 (SDR, would need small FPGA, maybe iCE40)
 * SX1257 (SDR, no FPGA needed)
 * SD card
-* logic analyzer/TOAD/glitch
 * clock generator (for multi-HackRF)
 * RF power detector
 * ultrasound
