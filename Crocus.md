@@ -23,4 +23,4 @@ Alternative pins may be selected with solder jumpers.
 
 ## I2C Address
 
-The default I2C addresses are 0x40 (read) and 0x41 (write).  Alternative addresses in the ranges 0x20-0x5F, 0xA0-0xCF, or 0xE0-0xEF may be selected with solder jumpers.  Refer to the Crocus schematic and to the PCA9674 data sheet for details.
+The default I2C addresses are 0x40 (write) and 0x41 (read).  Alternative addresses in the ranges 0x20-0x5F, 0xA0-0xCF, or 0xE0-0xEF may be selected with solder jumpers.  Refer to the Crocus schematic and to the PCA9674 data sheet for details.
