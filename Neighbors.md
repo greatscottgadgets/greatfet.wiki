@@ -37,3 +37,5 @@
 * USB Type-C sniffer
 * triple 2.4 GHz GFSK receiver for monitoring Bluetooth LE advertising channels
 * LCD
+* nRF8001
+* general comms: Ethernet, Bluetooth, Wi-Fi, etc.?
