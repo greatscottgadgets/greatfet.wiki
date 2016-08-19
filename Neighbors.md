@@ -6,10 +6,11 @@
 
 # in progress
 
-* dual 10/100 (LAN tap)
-* IR
 * Edelweiss: CC1310
 * Foxglove: level shifter/logic analyzer/TOAD/glitch
+* Gladiolus: IR
+* Heliopsis: googly eyes
+* dual 10/100 (LAN tap)
 
 # rough ideas
 
