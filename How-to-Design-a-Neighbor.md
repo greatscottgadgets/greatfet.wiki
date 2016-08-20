@@ -37,3 +37,5 @@ If you have an option to use I2C as the primary interface to your neighbor, use 
 Solder jumpers can also be used to provide alternative pin selections for any pin.  See [Begonia](Begonia) for an example.
 
 If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  See [Crocus](Crocus) for an example.
+
+Use no more power than you need.  Stacked neighbors may only draw a total of 150 mA from the 3.3 V supply, so a power hungry neighbor may be incompatible.
