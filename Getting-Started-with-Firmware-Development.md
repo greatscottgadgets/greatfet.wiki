@@ -15,7 +15,7 @@ git clone --recursive https://github.com/dominicgs/GreatFET-experimental
 Then install the host tools:
 ```
 cd GreatFET-experimental/host
-python setupy.py build
+python setup.py build
 sudo python setup.py install
 ```
 
