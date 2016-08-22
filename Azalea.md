@@ -16,6 +16,8 @@ Features:
 
 GreatFET is designed to provide a significant step up in capabilities from GoodFET while making the design manufacturable at a lower cost than GoodFET.  In addition to being designed for automated assembly, it can be hand-assembled with a soldering iron, though it is a more complicated assembly than GoodFET.  An important similarity to GoodFET is that GreatFET has a USB bootloader in ROM, so it is possible to build a board by hand and install firmware onto it without the need of any external programming hardware.
 
+Except where noted below, all pins on expansion ports are referenced to 3.3 V.
+
 ## J1 (NEIGHBOR1) Pinout
 
 Pin|Symbol|Special Function|Notes    |U1 Pin|GPIO |U0 |U1 |U2  |EMC        |SGPIO|ENET      |CAN1|SSP0|SSP1|I2S0           |I2S1  |USB0     |USB1     |SD   |MISC   |PWM  |TIMER  |SCT     
