@@ -42,7 +42,7 @@ ADC08351 will probably be the winner.
 
 ### IR LED
 
-LEDs are quite narrowband, but they are also inexpensive.  Maybe have two or three at different wavelengths.
+LEDs are quite narrowband, but they are also inexpensive.  Maybe have two or three at different wavelengths.  On the other hand, IR receivers tend to have much wider bandwidth, so perhaps only one LED is necessary.  Some investigation of receivers (and their optical filters) is required.
 
 * Everlight IR12-21C/TR8, 940 nm, SMT side view
 * Everlight SIR12-21C/TR8, 875 nm, SMT side view
@@ -67,6 +67,10 @@ Would be nice for dealing with sunlight, etc.
 ### Sample Rate Configuration
 
 Maybe design for a fixed sample rate to avoid the cost of variable/switchable anti-aliasing filters.  Decimation can be performed on the LPC4330 up to some rate.  It can also be performed on the host computer.
+
+### DAC Bypass
+
+Many applications use On-Off Keying (OOK), so a DAC is not needed.  It should be possible to bypass the DAC and control the TX LED(s) with one pin.
 
 ## Inspiration
 
