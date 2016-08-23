@@ -42,6 +42,12 @@ ADC08351 will probably be the winner.
 
 ### IR LED
 
+LEDs are quite narrowband, but they are also inexpensive.  Maybe have two or three at different wavelengths.
+
+* Everlight IR12-21C/TR8, 940 nm, SMT side view
+* Everlight SIR12-21C/TR8, 875 nm, SMT side view
+* Vishay VSMG10850, 850 nm, SMT side view
+
 ### DAC
 
 ## Design Ideas
