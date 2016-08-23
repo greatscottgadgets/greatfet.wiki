@@ -1,0 +1,70 @@
+Gladiolus is the code name for an infrared neighbor under development.  The concept is to execute IR RX and TX in the style of Software Defined Radio (SDR), enabling implementation of arbitrary IR protocols.  In every known over-the-air IR implementation, only the amplitude of the optical signal is modulated, so we need to detect/modulate the amplitude with a single ADC/DAC.
+
+## Potential Targets
+
+* 20 to 60 kHz IR remote control systems
+* IrDA up to 4 Mbps
+* Bosch Integrus audio broadcast over IR (DQPSK over AM)
+* proximity sensors
+
+## Wavelength
+
+Though many IR-over-fiber implementations use longer wavelengths, all over-the-air targets we've identified use wavelengths between 850 and 950 nm.  Gladiolus should be able to detect and produce IR over that range.
+
+## Possible Components
+
+Cost is important for all components.
+
+### photodiode
+
+* Vishay VEMD11940FX01 SMT side-view 780-1050 nm
+* Everlight PD204-6B through-hole 840-1100 nm
+
+### expensive wideband photodiodes if we ever have the need
+
+* API SD002-151-001 SMT 800-1700 nm
+* Marktech MTPD1346D-150 through-hole 800-1750 nm
+
+### ADC
+
+Dynamic range of 8 bits is probably enough.  Low power consumption would be neighborly.
+
+* ADC08351 2 to 42 Msps, 8 bits, 2.7 to 3.6 V, 40 mW
+* ADC08060 20 to 60 Msps, 8 bits, 2.7 to 3.6 V, 76 mW
+* ADC10065 20 to 65 Msps, 10 bits, 2.7 to 3.6 V, 68 mW
+* AD9283 1 to 50 Msps, 8 bits, 2.7 to 3.6 V, 80 mW (also available in 80 or 100 Msps)
+* MAX1193 ? to 45 Msps, 8 bits, 2.7 to 3.6 V, 57 mW
+* ADS931 10 ksps to 33 Msps, 8 bits, 2.7 to 5.5 V, 69 mW
+
+ADC08351 will probably be the winner.
+
+### IR LED
+
+### DAC
+
+## Design Ideas
+
+### ADC/DAC MCU interface
+
+Use SGPIO similar to HackRF One implementation except we probably do not need an external clock signal.
+
+### ADC/DAC clock
+
+Modify the SGPIO configuration to produce the clock signal.  If that doesn't work, use a clock output from the LPC4330 audio PLL.
+
+### Automatic Gain Control
+
+Would be nice for dealing with sunlight, etc.
+
+### Sample Rate Configuration
+
+Maybe design for a fixed sample rate to avoid the cost of variable/switchable anti-aliasing filters.  Decimation can be performed on the LPC4330 up to some rate.  It can also be performed on the host computer.
+
+## Inspiration
+
+[http://onetransistor.blogspot.com/2014/12/infrared-protocol-analysis-with-pc.html](http://onetransistor.blogspot.com/2014/12/infrared-protocol-analysis-with-pc.html)
+[http://winlirc.sourceforge.net/](http://winlirc.sourceforge.net/)
+[https://github.com/devttys0/IRis](https://github.com/devttys0/IRis)
+[http://www.analogzoo.com/2016/08/photodiode-amplifier-design/](http://www.analogzoo.com/2016/08/photodiode-amplifier-design/)
+[http://defcon-wireless-village.com/speakers.html#blinded_by_the_light](http://defcon-wireless-village.com/speakers.html#blinded_by_the_light)
+[http://dangerousprototypes.com/docs/USB_Infrared_Toy](http://dangerousprototypes.com/docs/USB_Infrared_Toy)
