@@ -63,8 +63,13 @@ Maybe design for a fixed sample rate to avoid the cost of variable/switchable an
 ## Inspiration
 
 [http://onetransistor.blogspot.com/2014/12/infrared-protocol-analysis-with-pc.html](http://onetransistor.blogspot.com/2014/12/infrared-protocol-analysis-with-pc.html)
+
 [http://winlirc.sourceforge.net/](http://winlirc.sourceforge.net/)
+
 [https://github.com/devttys0/IRis](https://github.com/devttys0/IRis)
+
 [http://www.analogzoo.com/2016/08/photodiode-amplifier-design/](http://www.analogzoo.com/2016/08/photodiode-amplifier-design/)
+
 [http://defcon-wireless-village.com/speakers.html#blinded_by_the_light](http://defcon-wireless-village.com/speakers.html#blinded_by_the_light)
+
 [http://dangerousprototypes.com/docs/USB_Infrared_Toy](http://dangerousprototypes.com/docs/USB_Infrared_Toy)
