@@ -38,6 +38,8 @@ Dynamic range of 8 bits is probably enough.  Low power consumption would be neig
 
 ADC08351 will probably be the winner.
 
+### Amplifier
+
 ### IR LED
 
 ### DAC
