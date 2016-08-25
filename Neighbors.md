@@ -41,3 +41,4 @@
 * general comms: Ethernet, Bluetooth, Wi-Fi, etc.?
 * one or more of the Cypress Wi-Fi and/or Bluetooth chips formerly owned by Broadcom
 * KNX
+* weather station
