@@ -11,6 +11,7 @@
 * [Gladiolus](Gladiolus): IR
 * Heliopsis: googly eyes
 * dual 10/100 (LAN tap)
+* weather station
 
 # rough ideas
 
@@ -41,4 +42,3 @@
 * general comms: Ethernet, Bluetooth, Wi-Fi, etc.?
 * one or more of the Cypress Wi-Fi and/or Bluetooth chips formerly owned by Broadcom
 * KNX
-* weather station
