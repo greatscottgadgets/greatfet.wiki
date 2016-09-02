@@ -50,6 +50,9 @@ LEDs are quite narrowband, but they are also inexpensive.  Maybe have two or thr
 
 ### DAC
 
+* AD9704
+* AD9708
+
 ## Design Ideas
 
 ### ADC/DAC MCU interface
