@@ -17,7 +17,7 @@ Cost is important for all components.
 
 ### photodiode
 
-* Vishay VEMD11940FX01 SMT side-view 780-1050 nm
+* Vishay VEMD11940FX01 SMT side-view 780-1050 nm (good except for slow response time)
 * Everlight PD204-6B through-hole 840-1100 nm
 
 ### expensive wideband photodiodes if we ever have the need
@@ -47,6 +47,21 @@ LEDs are quite narrowband, but they are also inexpensive.  Maybe have two or thr
 * Everlight IR12-21C/TR8, 940 nm, SMT side view
 * Everlight SIR12-21C/TR8, 875 nm, SMT side view
 * Vishay VSMG10850, 850 nm, SMT side view
+
+### Fast IR LEDs
+
+For high speed applications, one of these would be nice:
+
+* TSHF5210
+* TSMF1000
+* TSMF1020
+* TSMF1030
+* TSHF6410
+* TSHF5410
+* VSMF3710
+* VSMF2893
+* TSSF4500
+* HSDL-44x0
 
 ### DAC
 
