@@ -36,7 +36,7 @@ Dynamic range of 8 bits is probably enough.  Low power consumption would be neig
 * MAX1193 ? to 45 Msps, 8 bits, 2.7 to 3.6 V, 57 mW
 * ADS931 10 ksps to 33 Msps, 8 bits, 2.7 to 5.5 V, 69 mW
 
-ADC08351 will probably be the winner.
+AD9283 wins because of ease of interface.
 
 ### Amplifier
 
