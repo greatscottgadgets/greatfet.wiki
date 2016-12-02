@@ -41,6 +41,9 @@ AD9283 wins because of ease of interface.
 
 ### Amplifier
 
+* LMH6629 transimpedance amplifier to interface with photodiode
+* AD8330 variable gain amplifier to interface with ADC
+
 ### IR LED
 
 LEDs are quite narrowband, but they are also inexpensive.  Maybe have two or three at different wavelengths.  On the other hand, IR receivers tend to have much wider bandwidth, so perhaps only one LED is necessary.  Some investigation of receivers (and their optical filters) is required.
