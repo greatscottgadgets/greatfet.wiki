@@ -19,6 +19,7 @@ Cost is important for all components.
 
 * Vishay VEMD11940FX01 SMT side-view 780-1050 nm (good except for slow response time)
 * Everlight PD204-6B through-hole 840-1100 nm
+* Vishay VBPW34FASR has very high sensitivity due to large surface area but is somewhat slow (used in IRis)
 
 ### expensive wideband photodiodes if we ever have the need
 
