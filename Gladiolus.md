@@ -107,3 +107,5 @@ Many applications use On-Off Keying (OOK), so a DAC is not needed.  It should be
 [http://defcon-wireless-village.com/speakers.html#blinded_by_the_light](http://defcon-wireless-village.com/speakers.html#blinded_by_the_light)
 
 [http://dangerousprototypes.com/docs/USB_Infrared_Toy](http://dangerousprototypes.com/docs/USB_Infrared_Toy)
+
+EVAL-CN0272-SDPZ is an interesting evaluation board with similar capabilities.
