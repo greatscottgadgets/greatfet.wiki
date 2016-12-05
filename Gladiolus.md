@@ -56,16 +56,14 @@ LEDs are quite narrowband, but they are also inexpensive.  Maybe have two or thr
 
 For high speed applications, one of these would be nice:
 
-* TSHF5210
-* TSMF1000
-* TSMF1020
-* TSMF1030
-* TSHF6410
-* TSHF5410
-* VSMF3710
-* VSMF2893
-* TSSF4500
-* HSDL-44x0
+* TSHF5210: PTH, 30 ns, 890 nm, 100 mA, 180 mW/sr, 20 deg
+* TSMF10x0: SMT, 30 ns, 890 nm, 100 mA, 25 mW/sr, 34 deg
+* TSHF6410: PTH, 30 ns, 890 nm, 100 mA, 70 mW/sr, 44 deg
+* TSHF5410: PTH, 30 ns, 890 nm, 100 mA, 70 mW/sr, 44 deg
+* VSMF3710: SMT, 30 ns, 890 nm, 100 mA, 10 mW/sr, 120 deg
+* VSMF2893: SMT, 30 ns, 890 nm, 100 mA, 20 mW/sr, 50 deg
+* TSSF4500: PTH, 30 ns, 890 nm, 100 mA, 20 mW/sr, 44 deg
+* HSDL-44x0: SMT, 40 ns, 875 nm
 
 ### DAC
 
