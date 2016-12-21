@@ -41,7 +41,7 @@ AD9283 wins because of ease of interface.
 
 ### Amplifier
 
-* LMH6629 transimpedance amplifier to interface with photodiode
+* THS4520 transimpedance amplifier to interface with photodiode
 * AD8330 variable gain amplifier to interface with ADC
 
 ### IR LED
