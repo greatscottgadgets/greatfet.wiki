@@ -21,7 +21,7 @@ sudo python setup.py install
 
 Next build the firmware:
 ```
-cd ../../firmware/libopencm3
+cd ../firmware/libopencm3
 make
 cd ../greatfet_usb
 mkdir build
