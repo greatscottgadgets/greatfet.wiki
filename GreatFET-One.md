@@ -1,4 +1,4 @@
-Azalea is the code name for the first LPC43xx-based GreatFET board.  It will probably be renamed "GreatFET One" or something like that when/if it goes into production.  Azalea is a universal USB peripheral.  By adding expansion boards called "neighbors", you can turn GreatFET Azalea into a USB peripheral that does almost anything.  Most importantly it is designed to be a successor to the [GoodFET](http://goodfet.sourceforge.net/) project, providing the functions of not just one GoodFET board but of several popular variants.
+GreatFET One is a universal USB peripheral.  By adding expansion boards called "neighbors", you can turn GreatFET One into a USB peripheral that does almost anything.  Most importantly it is designed to be a successor to the [GoodFET](http://goodfet.sourceforge.net/) project, providing the functions of not just one GoodFET board but of several popular variants.  GreatFET One was previously referred to by the code name "Azalea".
 
 Features:
 * LPC4330 microcontroller (U1)
