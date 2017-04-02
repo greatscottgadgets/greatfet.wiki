@@ -10,7 +10,7 @@
 * Foxglove: level shifter/logic analyzer/TOAD/glitch
 * [Gladiolus](Gladiolus): IR
 * Heliopsis: googly eyes
-* [Indigo]: ChipWhisperer 20-Pin Connector + Voltage Glitching
+* [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
 * dual 10/100 (LAN tap)
 * weather station
 
