@@ -11,9 +11,35 @@ Gladiolus is the code name for an infrared neighbor under development.  The conc
 
 Though many IR-over-fiber implementations use longer wavelengths, all over-the-air targets we've identified use wavelengths between 850 and 950 nm.  Gladiolus should be able to detect and produce IR over that range.
 
+## Getting Started with Gladiolus
+
+Our host software is currently in another repo:
+
+    git clone https://github.com/dominicgs/GreatFET-experimental.git
+
+You should see a firmware and a host directory in there.  The host code is written in python, so you'll need to cd to host and then run
+
+    python setup.py build
+    sudo python setup.py install
+
+This will install a greatfet python library and some of the host tools.  The one that you want for SDIR is greatfet_sdir (it may not be installed to your path, but it's also in that host directory)
+
+For receive, I like to use GNU Radio via a pipe.  So:
+
+    mkfifo /tmp/fifo
+    greatfet_sdir -r -S 10200000 -f /tmp/fifo
+
+That's going to capture at 10.2 MSps.  In GNU Radio Companion connect a file source (pointed at /tmp/fifo with Byte type) through UChar to Float and into visualization blocks such as a QT GUI Time Sink or QT GUI Frequency Sink.  If they're too strong or weak, the blue potentiometer on the board is used for adjusting the RX gain (TX gain is always max, so you control power by scaling the values that you transmit).  We'll have digitally controlled gain in the future, but it is manual for now.
+
+To replay a capture:
+    greatfet_sdir -S 10200000 -f <filename>
+
+If you want to transmit from a GRC flowgraph:
+    greatfet_sdir -S 10200000 -f /tmp/fifo
+
 ## Possible Components
 
-Cost is important for all components.
+Parts have been selected, but I'm keeping these old notes for future reference in case we need to change anything. Cost is important for all components.
 
 ### photodiode
 
