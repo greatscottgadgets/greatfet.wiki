@@ -22,7 +22,7 @@ You should see a firmware and a host directory in there.  The host code is writt
     python setup.py build
     sudo python setup.py install
 
-This will install a greatfet python library and some of the host tools.  The one that you want for SDIR is greatfet_sdir (it may not be installed to your path, but it's also in that host directory)
+This will install a greatfet python library and some of the host tools.  The one that you want for SDIR is greatfet_sdir (it may not be installed to your path, but it's also in that host directory).  The input/output is a stream of unsigned bytes.
 
 For receive, I like to use GNU Radio via a pipe.  So:
 
