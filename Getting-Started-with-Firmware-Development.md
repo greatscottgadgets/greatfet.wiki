@@ -4,7 +4,7 @@ Hardware designs are in this (greatfet) repo, but there is no firmware here.  Th
 
 To get started, you will need to install the dependencies:
 ```
-sudo apt-get install gcc-arm-none-eabi libnewlib-arm-none-eabi cmake make dfu-util
+sudo apt-get install gcc-arm-none-eabi libnewlib-arm-none-eabi cmake make dfu-util python-setuptools python-yaml
 ```
 
 Acquire the code by cloning the repository:
