@@ -1,0 +1,1 @@
+Jasmine is a Lithium Polymer battery pack and charging circuit for GreatFET.
