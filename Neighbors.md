@@ -13,6 +13,7 @@
 * [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
 * dual 10/100 (LAN tap)
 * weather station
+* Jasmine: Lithium Polymer battery pack/charger
 
 # rough ideas
 
