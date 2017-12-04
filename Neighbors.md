@@ -14,7 +14,7 @@
 * dual 10/100 (LAN tap)
 * weather station
 * Jasmine: Lithium Polymer battery pack/charger
-* Kniphofia: iCE40 FPGA capable of remapping neighbor pins
+* [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
 
 # rough ideas
 
