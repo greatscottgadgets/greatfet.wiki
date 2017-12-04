@@ -14,6 +14,7 @@
 * dual 10/100 (LAN tap)
 * weather station
 * Jasmine: Lithium Polymer battery pack/charger
+* Kniphofia: iCE40 FPGA capable of remapping neighbor pins
 
 # rough ideas
 
@@ -30,7 +31,6 @@
 * NFC/RFID
 * DPA
 * JTAG (like bus blaster and/or Black Magic Probe) (could be satisfied by Foxglove)
-* iCE40
 * AT86RF215 (SDR, would need small FPGA, maybe iCE40)
 * SX1257 (SDR, no FPGA needed)
 * SD card
