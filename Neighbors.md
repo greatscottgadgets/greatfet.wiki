@@ -20,6 +20,8 @@
 
 * RNG
 * DAQ
+* pulse generation (TTL)
+* arbitrary waveform generation
 * magstripe
 * barcode
 * dual cc1101
