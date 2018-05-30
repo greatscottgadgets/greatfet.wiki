@@ -15,6 +15,7 @@
 * weather station
 * Jasmine: Lithium Polymer battery pack/charger
 * [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
+* [Lily](Lily): RF power detector
 
 # rough ideas
 
