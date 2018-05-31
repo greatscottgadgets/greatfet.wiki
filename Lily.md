@@ -1,9 +1,12 @@
 Lily is the code name for an RF power detector and antenna testing neighbor.
 
 ## potential ICs
-* LTC5507 100kHz - 1GHz
-* HMC1120LP4E DC - 3.9GHz
-* MAX2016 LF - 2.5GHz dual channel
+* LTC5507 100 kHz - 1 GHz
+* HMC1120LP4E DC - 3.9 GHz
+* MAX2016 LF - 2.5 GHz dual channel
+* ADL5904 DC - 6 GHz
+* AD8363 DC - 6 GHz
+* HMC909LP4E DC - 5.8 GHz
 
 ## Pin usage
 
