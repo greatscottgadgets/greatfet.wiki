@@ -12,5 +12,8 @@ Lily is the code name for an RF power detector and antenna testing neighbor.
 
 signal  | pin     | alt1  | alt2
 --------|---------|-------|-----
-VOUT     | J2.05   | J2.09 | J2.16
-ENBL     | J1.03   | J1.04 | J1.05
+VOUT    | J2.05   | J2.09 | J2.16
+ENBL    | J1.03   | J1.04 | J1.05
+RST     | GND     | J1.20 | J1.22
+Q       |         | J2.17 | J2.18
+Q bar   |         | J2.30 | J2.31
