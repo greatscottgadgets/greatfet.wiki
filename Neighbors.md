@@ -16,6 +16,7 @@
 * [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
 * [Lily](Lily): RF power detector
 * Magnolia: TDR, dual ethernet (LAN tap)
+* Narcissus: a jig for testing GreatFET One
 
 # rough ideas
 
