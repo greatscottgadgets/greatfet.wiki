@@ -17,6 +17,7 @@
 * [Lily](Lily): RF power detector
 * Magnolia: TDR, dual ethernet (LAN tap)
 * Narcissus: a jig for testing GreatFET One
+* Orchid: ADF7242 transceiver
 
 # rough ideas
 
