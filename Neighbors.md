@@ -17,7 +17,7 @@
 * [Lily](Lily): RF power detector
 * Magnolia: TDR, dual ethernet (LAN tap)
 * Narcissus: a jig for testing GreatFET One
-* Orchid: ADF7242 transceiver
+* [Lucky Bamboo](Lucky Bamboo): ADF7242 transceiver
 
 # rough ideas
 
@@ -29,7 +29,6 @@
 * barcode
 * dual cc1101
 * cc12xx?
-* ADF7242
 * dual CAN
 * ODB-II ?
 * DTMF
