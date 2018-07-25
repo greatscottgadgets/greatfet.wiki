@@ -17,7 +17,7 @@
 * [Lily](Lily): RF power detector
 * Magnolia: TDR, dual ethernet (LAN tap)
 * Narcissus: a jig for testing GreatFET One
-* [Lucky Bamboo](Lucky Bamboo): ADF7242 transceiver
+* [Lucky Bamboo](Lucky-Bamboo): ADF7242 transceiver
 
 # rough ideas
 
