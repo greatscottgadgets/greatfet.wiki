@@ -1,4 +1,4 @@
-Daffodil is the code name for the Solderless Breadboard Neighbor for GreatFET.  It provides a solderless breadboard plus a small solderable breadboard area.
+Daffodil is the code name for the Solderless Breadboard Neighbor for GreatFET.  It provides a solderless breadboard plus a small solderable breadboard area for through-hole prototyping.
 
 ## Solderless Breadboard Compatibility
 
