@@ -18,6 +18,7 @@
 * Magnolia: TDR, dual ethernet (LAN tap)
 * Narcissus: a jig for testing GreatFET One
 * [Lucky Bamboo](Lucky-Bamboo): ADF7242 transceiver
+* [Orchid](Orchid): Breakout board for common hardware hacking interfaces
 
 # rough ideas
 
