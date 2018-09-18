@@ -1,5 +1,6 @@
-Here's some quick info for people with prototype boards who want to get started with firmware development.
+Here's some quick info for people with GreatFETs who want to get started with firmware development.
 
+### Fresh install
 To get started, you will need to install the dependencies:
 ```
 sudo apt-get install gcc-arm-none-eabi libnewlib-arm-none-eabi cmake make dfu-util python-setuptools python-yaml
@@ -9,17 +10,26 @@ Acquire the code by cloning the repository:
 ```
 git clone --recursive https://github.com/greatscottgadgets/greatfet.git
 ```
-
-Then install the host tools:
+### Updating your repository
+You should already have the prerequisites installed as above.  Now update the GreatFET repository that you have previously cloned:
 ```
-cd greatfet/host
+cd greatfet
+git pull
+git submodule update
+```
+
+### Installing host tools
+The host tools are written in Python.  To install them, run the following from the root of the cloned repository:
+```
+cd host
 python setup.py build
 sudo python setup.py install
 ```
 
-Next build the firmware:
+### Building and flashing firmware
+The firmware currently constitutes two parts, `libopencm3` and `greatfet_usb`.  We build the library first, then the firmware on top of it:
 ```
-cd ../firmware/libopencm3
+cd firmware/libopencm3
 make
 cd ../greatfet_usb
 mkdir build
