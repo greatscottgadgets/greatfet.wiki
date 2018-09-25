@@ -1,0 +1,25 @@
+# Classes
+
+The new _GreatFET Communications Protocol_ uses a simple Class/Verb scheme to organize protocol-independent commands. __Classes__ organize groups of related functions, while __verbs__ provide the functions themselves. This very much parallels the organization of GoodFET commands.
+
+Examples of _classes_:
+  * SPI functionality
+  * FaceDancer ("GreatDancer") functionality
+  * Debug utilities
+  * GPIO
+
+Examples of _verbs_:
+  * Configure the SPI bus to set e.g. polarity
+  * Read a USB1 status register (for consumption by the FaceDancer host)
+  * Return the contents of the device's debug ring
+  * Set a particular pin to a given value
+
+Each class is identified by a unique __32-bit integer__. Each verb is identified by a _separately-namespaced_ __32-bit integer__. To add a class to GreatFET, first reserve its number in the Class Registry below.
+
+## Class Registry
+
+| Class Number | Class Name  | Description  | Verb List
+|:-:|:-:|:-:|:-:|
+| 0  | Core  | core device identification functionality  |
+ Link 
+| 10  | Debug | debug utilities | Link
