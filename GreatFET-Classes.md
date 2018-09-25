@@ -20,6 +20,5 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 
 | Class Number | Class Name  | Description  | Verb List
 |:-:|:-:|:-:|:-:|
-| 0  | Core  | core device identification functionality  |
- Link 
+| 0  | Core  | core device identification functionality | Link 
 | 10  | Debug | debug utilities | Link
