@@ -21,4 +21,5 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | Class Number | Class Name  | Description  | Verb List
 |:-:|:-:|:--|:-:|
 | 0x0  | Core  | core device identification functionality | Link 
+| 0x1  | Firmware | verbs for working with/updating device firmware  | Link 
 | 0x10  | Debug | debug utilities | Link
