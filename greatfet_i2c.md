@@ -12,7 +12,7 @@ SCL     |I2C0_SCL|J2.40
 [scan(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L49) - scans the GreatFET I2C Bus for connected I2C devices
 
 ```
-$ ./greatfet_i2c.py -z
+$ greatfet_i2c -z
 Working address(es):
 0x40
 0x41
@@ -21,7 +21,7 @@ Working address(es):
 [transmit(GreatFET, address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L57) - sends/receives data over the I2C bus to/from a device with the specified address, data, and number of bytes to receive
 
 ```
-$ ./greatfet_i2c.py -t J -a 0x40 -r 1 -v
+$ greatfet_i2c -t J -a 0x40 -r 1 -v
 Trying to find a GreatFET device...
 GreatFET One found. (Serial number: 0000000000000000xxxxxxxxxxxxxxxx)
 received bytes:
