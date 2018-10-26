@@ -20,6 +20,8 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 
 | Class Number | Class Name  | Description  | Verb List
 |:-:|:-:|:--|:-:|
-| 0x0  | Core  | core device identification functionality | Link 
-| 0x1  | Firmware | verbs for working with/updating device firmware  | Link 
-| 0x10  | Debug | debug utilities | Link
+| 0x0  | core  | core device identification functionality | Link 
+| 0x1  | firmware | verbs for working with/updating device firmware  | Link 
+| 0x10  | debug | debug utilities | Link
+| 0x100  | example | example verbs meant to illustrate the comms protocol | 
+| 0x101  | spi_flash | verbs for programming SPI flashes | 
