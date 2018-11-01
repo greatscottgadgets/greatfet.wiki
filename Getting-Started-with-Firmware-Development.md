@@ -20,10 +20,17 @@ git submodule update
 
 ### Installing host tools
 The host tools are written in Python.  To install them, run the following from the root of the cloned repository:
+
 ```
-cd host
+pushd libgreat/host/
 python setup.py build
 sudo python setup.py install
+popd
+
+pushd host/
+python setup.py build
+sudo python setup.py install
+popd
 ```
 
 ### Building and flashing firmware
