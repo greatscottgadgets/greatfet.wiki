@@ -25,3 +25,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x10  | debug | debug utilities | Link
 | 0x100  | example | example verbs meant to illustrate the comms protocol | 
 | 0x101  | spi_flash | verbs for programming SPI flashes | 
+| 0x102  | heartbeat | control the GreatFET's idle/"heartbeat" LED | 
