@@ -27,3 +27,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x101  | spi_flash | verbs for programming SPI flashes | 
 | 0x102  | heartbeat | control the GreatFET's idle/"heartbeat" LED | 
 | 0x103  | gpio | raw control over the GreatFET's GPIO pins | 
+| 0x104  | greatdancer | remote control over the GreatFET's usb1 port, for e.g. FaceDancer | 
