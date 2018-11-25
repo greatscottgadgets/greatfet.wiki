@@ -1,4 +1,4 @@
-GreatFET One is a universal USB peripheral.  By adding expansion boards called "neighbors", you can turn GreatFET One into a USB peripheral that does almost anything.  Most importantly it is designed to be a successor to the [GoodFET](http://goodfet.sourceforge.net/) project, providing the functions of not just one GoodFET board but of several popular variants.  GreatFET One was previously referred to by the code name "Azalea".
+GreatFET One is a universal USB peripheral.  By adding expansion boards called "neighbors", you can turn GreatFET One into a USB peripheral that does almost anything.  Most importantly it is designed to be a successor to the [GoodFET](http://goodfet.sourceforge.net/) project, providing the functions of not just one GoodFET board but of several popular variants.  GreatFET One also goes by the code name "Azalea".
 
 Features:
 * LPC4330 microcontroller (U1)
