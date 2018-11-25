@@ -17,7 +17,7 @@
 * [Lily](Lily): RF power detector
 * Magnolia: TDR, dual ethernet (LAN tap)
 * Narcissus: a jig for testing GreatFET One
-* [Lucky Bamboo](Lucky-Bamboo): ADF7242 transceiver
+* [Lucky Bamboo](Lucky-Bamboo): quadruple 2.4 GHz ADF7242 transceiver for monitoring Bluetooth LE advertising channels
 * [Orchid](Orchid): Breakout board for common hardware hacking interfaces
 * [Peony](Peony): SDR based on AT86RF215IQ
 
@@ -43,7 +43,6 @@
 * RF power detector
 * ultrasound
 * USB Type-C sniffer
-* triple 2.4 GHz GFSK receiver for monitoring Bluetooth LE advertising channels
 * LCD
 * nRF8001
 * general comms: Ethernet, Bluetooth, Wi-Fi, etc.?
