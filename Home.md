@@ -2,7 +2,7 @@ Welcome to the GreatFET wiki!
 
 The GreatFET project produces interface tools for hardware hacking, making, and reverse engineering.  If you're new here, you'll probably want to check out the [GreatFET One](GreatFET-One) page first.
 
-# Main boards
+# Mainboards
 
 * [GreatFET One](GreatFET-One)
 
@@ -10,4 +10,27 @@ The GreatFET project produces interface tools for hardware hacking, making, and 
 
 We call expansion boards for GreatFET "neighbors".
 
-* [list of neighbors](Neighbors)
+* [List of neighbors](Neighbors)
+
+# Using GreatFET
+
+Many GreatFET functions are available for use through some handy command-line tools.
+
+* [greatfet_i2c](greatfet_i2c)
+* [greatfet_logic](greatfet_logic)
+
+# Programming with GreatFET
+
+Even more functions are possible through the Python interface.
+
+* API TBD
+
+# Writing Firmware for GreatFET
+
+* [Getting Started with Firmware Development](Getting-Started-with-Firmware-Development)
+* [Classes defined for the GreatFET Communications Protocol](GreatFET-Classes)
+
+# Designing GreatFET Hardware
+
+* [How to Design a Neighbor](How-to-Design-a-Neighbor)
+* [I2C Registry](I2C-Registry)
