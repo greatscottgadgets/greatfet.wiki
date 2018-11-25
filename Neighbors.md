@@ -4,7 +4,7 @@
 * [Crocus](Crocus): nRF24L01+
 * [Daffodil](Daffodil): through-hole prototyping
 
-# in progress
+# some progress made
 
 * Edelweiss: CC1310
 * [Foxglove](Foxglove): level shifter/logic analyzer/TOAD/glitch
@@ -19,6 +19,7 @@
 * Narcissus: a jig for testing GreatFET One
 * [Lucky Bamboo](Lucky-Bamboo): ADF7242 transceiver
 * [Orchid](Orchid): Breakout board for common hardware hacking interfaces
+* [Peony](Peony): SDR based on AT86RF215IQ
 
 # rough ideas
 
@@ -36,7 +37,6 @@
 * NFC/RFID
 * DPA
 * JTAG (like bus blaster and/or Black Magic Probe) (could be satisfied by Foxglove)
-* AT86RF215 (SDR, would need small FPGA, maybe iCE40)
 * SX1257 (SDR, no FPGA needed)
 * SD card
 * clock generator (for multi-HackRF)
