@@ -27,4 +27,7 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x101  | spi_flash | verbs for programming SPI flashes | 
 | 0x102  | heartbeat | control the GreatFET's idle/"heartbeat" LED | 
 | 0x103  | gpio | raw control over the GreatFET's GPIO pins | 
-| 0x104  | greatdancer | remote control over the GreatFET's usb1 port, for e.g. FaceDancer | 
+| 0x104  | greatdancer | remote control over the GreatFET's USB1 port in device mode, for e.g. FaceDancer | 
+| 0x105  | usbhost | remote control over the GreatFET's USB port in host mode, for e.g. FaceDancer |
+| 0x106  | glitchkit | control over the GlitchKit API, and control over simple triggers |
+| 0x107  | glitchkit_usb | control over functionality intended to help with timing USB fault injection |
