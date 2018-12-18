@@ -3,3 +3,4 @@
 * UART with 'standard' pin order
 * SPI
 * I2C
+* JTAG
