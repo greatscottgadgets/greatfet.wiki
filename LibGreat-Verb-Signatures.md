@@ -60,8 +60,10 @@ Format | Bytes | C-Type | Python Type | libgreat parse function | libgreat respo
  S |   | `char[]` | string | `comms_argument_read_string` | `comms_response_add_string` | (4)
  X |   | `uint8_t` | bytes of length 1 | `comms_argument_read_string` | `comms_response_add_string` | (3)(5)
 
- (1) -- null padding byte; rarely used
- (2) -- see python docs
- (3) -- typically used with repeat specifier
- (4) -- encodes a null-terminated string
- (5) -- encodes raw bytes; repeated elements are merged into a single entry
+note number | description 
+--- | ---
+ (1) | null padding byte; rarely used
+ (2) | see python docs
+ (3) | typically used with repeat specifier
+ (4) | encodes a null-terminated string
+ (5) | encodes raw bytes; repeated elements are merged into a single entry
