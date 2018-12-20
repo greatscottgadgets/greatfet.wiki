@@ -31,3 +31,6 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x105  | usbhost | remote control over the GreatFET's USB port in host mode, for e.g. FaceDancer |
 | 0x106  | glitchkit | control over the GlitchKit API, and control over simple triggers |
 | 0x107  | glitchkit_usb | control over functionality intended to help with timing USB fault injection |
+| 0x108  | i2c | communication as an I2C master
+| 0x109  | spi | communication as SPI master
+| 0x10A  | leds | control over a given board's LEDs
