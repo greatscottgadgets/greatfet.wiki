@@ -23,14 +23,15 @@ Many GreatFET functions are available for use through some handy command-line to
 
 Even more functions are possible through the Python interface.
 
-* API TBD
+* Using our high-level Python APIs [forthcoming]
+* Using our low-level APIs  [forthcoming]
+    * Classes and Verbs from the host perspective [forthcoming]
 
 # Writing Firmware for GreatFET
 
 * [Getting Started with Firmware Development](Getting-Started-with-Firmware-Development)
 * Adding firmware functionality using LibGreat Comms [main article forthcoming]
     * Classes and Verbs from the firmware perspective [forthcoming]
-    * Classes and Verbs from the host perspective [forthcoming]
     * [Documentation for specifying LibGreat Verb Signatures](LibGreat-Verb-Signatures)
     * [Classes defined for the GreatFET Communications Protocol](GreatFET-Classes)
 
