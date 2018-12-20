@@ -170,7 +170,7 @@ In this case, we repeatedly call `comms_argument_parse_uint32_t` to capture each
 
 In some cases, we may not exactly be able to describe our data format using the strings above; or we may not know the data format until run-time. In these cases, the verb signature can be replaced with the string `"*"`, which indicates that the signature is too complex to be handled automatically.
 
-Using this signature allows us to be flexible, but comes at a significant cost: the host code can no longer automatically generate RPC methods for us. It becomes our reponsibility to provide code on the host side for to interface with these verbs. Typically, this is accomplished using the `execute_raw_command` method of the `CommsBackend` class.  See the on-line help for more documentation:
+Using this signature allows us to be flexible, but comes at a significant cost: the host code can no longer automatically generate RPC methods for us. It becomes our responsibility to provide code on the host side for to interface with these verbs. Typically, this is accomplished using the `execute_raw_command` method of the `CommsBackend` class.  See the on-line help for more documentation:
 
 
 ```python
