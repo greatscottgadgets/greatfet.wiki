@@ -157,9 +157,9 @@ static int example_verb_sum_polar(struct command_transaction *trans)
     }
 
     // And respond with the relevant data.
-	comms_response_add_uint32_t(trans, sum_magnitude);
-	comms_response_add_uint32_t(trans, sum_angle);
-	return 0;
+    comms_response_add_uint32_t(trans, sum_magnitude);
+    comms_response_add_uint32_t(trans, sum_angle);
+    return 0;
 }
 ```
 
