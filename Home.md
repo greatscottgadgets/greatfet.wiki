@@ -29,6 +29,8 @@ Even more functions are possible through the Python interface.
 
 * [Getting Started with Firmware Development](Getting-Started-with-Firmware-Development)
 * Adding firmware functionality using LibGreat Comms [main article forthcoming]
+    * Classes and Verbs from the firmware perspective [forthcoming]
+    * Classes and Verbs from the host perspective [forthcoming]
     * [Documentation for specifying LibGreat Verb Signatures](LibGreat-Verb-Signatures)
     * [Classes defined for the GreatFET Communications Protocol](GreatFET-Classes)
 
