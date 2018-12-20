@@ -1,5 +1,3 @@
-# Classes
-
 The new _GreatFET Communications Protocol_ uses a simple Class/Verb scheme to organize protocol-independent commands. __Classes__ organize groups of related functions, while __verbs__ provide the functions themselves. This very much parallels the organization of GoodFET commands.
 
 Examples of _classes_:
