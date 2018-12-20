@@ -107,3 +107,73 @@ For the `s` and `X` specifiers, a length specifier of `*` indicates that the rel
 
 - On the python side, each format group accepts a single *tuple* (or *list*) that should contain each of the parenthesized types. So, the group `<(IIB)` would expect a single *tuple* contianing three integers, which would be packed as two consecutive `uint32_t`s followed by a `uint8_t`.
 - Each format group can accept a *repeat specifier*; so the string `<8(IB)` would denote eight pairs of one `uint32_t` and one `uint8_t`. A repeat specifier of `*` is also acceptable, which implies that the entire remainder of the arguments accepted or data parsed will consist of pairs of `uint32_t` and `uint8_t`.
+
+## Examples
+
+It may help to consider an example RPC with the following meta-data:
+
+```C
+{ .name = "sum_polar", .handler = example_verb_sum_polar, .in_signature = "<*(II)",
+   .out_signature = "<II", .in_param_names = "magnitudes_and_angles", .out_param_names = "sum_manitude, sum_angle",
+   .doc = "Sums together a collection of polar coordinates." },
+```
+
+The method's in-signature, `<*(II)`, demonstrates that the method expects any number of *two-element pairs*, which each contain a pair of integers. Accordingly, we might call it as follows:
+
+```python
+# Assuming the RPC is available as gf.apis.example.sum_polar:
+magnitude, angle = gf.apis.example.sum_polar((1, 2,), (3, 4),)
+```
+
+Each argument will be intepreted as a pair of 32-bit integers; so the resultant data stream will wind up looking like:
+
+```
+<uint32_t '1'><uint32_t '2'><uint32_t '3'><uint32_t '4'>
+```
+
+On the device side, we might read the data as follows:
+
+```C
+
+static int example_verb_sum_polar(struct command_transaction *trans)
+{
+    uint32_t sum_magnitude = 0, sum_angle = 0;
+
+    // While there's still data available in the string, grab vectors the data-stream.
+    while (comms_argument_data_remaining(trans)) {
+
+        // Read the next pair of vector components from the data stream...
+        uint32_t magnitude = comms_argument_parse_uint32_t(trans);
+        uint32_t angle = comms_argument_parse_uint32_t(trans);
+        
+        // ... do your math here.
+        // <left as an exercise to the reader>
+    } 
+
+    // Check to make sure we actually got all the pairs we tried to read.
+    // If we didn't, this function will fail out!
+    if (!comms_transaction_okay(trans)) {
+        return EBADMSG;
+    }
+
+    // And respond with the relevant data.
+	comms_response_add_uint32_t(trans, sum_magnitude);
+	comms_response_add_uint32_t(trans, sum_angle);
+	return 0;
+}
+```
+
+In this case, we repeatedly call `comms_argument_parse_uint32_t` to capture each piece of the input stream; using `comms_argument_data_remaining` to check how much data is left.
+
+
+## Omitting Verb Signatures
+
+In some cases, we may not exactly be able to describe our data format using the strings above; or we may not know the data format until run-time. In these cases, the verb signature can be replaced with the string `"*"`, which indicates that the signature is too complex to be handled automatically.
+
+Using this signature allows us to be flexible, but comes at a significant cost: the host code can no longer automatically generate RPC methods for us. It becomes our reponsibility to provide code on the host side for to interface with these verbs. Typically, this is accomplished using the `execute_raw_command` method of the `CommsBackend` class.  See the on-line help for more documentation:
+
+
+```python
+from pygreat.comms import CommsBackend
+help(CommsBackend.execute_raw_command)
+```
