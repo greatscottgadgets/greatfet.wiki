@@ -28,7 +28,9 @@ Even more functions are possible through the Python interface.
 # Writing Firmware for GreatFET
 
 * [Getting Started with Firmware Development](Getting-Started-with-Firmware-Development)
-* [Classes defined for the GreatFET Communications Protocol](GreatFET-Classes)
+* Adding firmware functionality using LibGreat Comms [forthcoming]
+    * [Documentation for specifying LibGreat Verb Signatures](LibGreat-Verb-Signatures)
+    * [Classes defined for the GreatFET Communications Protocol](GreatFET-Classes)
 
 # Designing GreatFET Hardware
 
