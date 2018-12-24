@@ -136,7 +136,7 @@ Pin|Symbol       |Special Function|Notes          |U1 Pin|GPIO |U0  |U2  |U3  |E
 7  |P2_12        |                |               |106   |1[12]|    |UCLK|    |A3     |      |        |       |       |CTOUT_4
 8  |P2_13        |                |               |108   |1[13]|    |DIR |    |A4     |      |        |       |       |CTIN_4 
 9  |RTC_ALARM    |                |               |129   |     |    |    |    |       |      |        |       |       |       
-10 |GND          |                |               |      |     |    |    |    |       |      |        |       |       |       
+10 |RTCX1        |                |               |      |     |    |    |    |       |      |        |       |       |       
 11 |RESET#       |                |pull-up, button|128   |     |    |    |    |       |      |        |       |       |       
 12 |VBAT         |                |               |127   |     |    |    |    |       |      |        |       |       |       
 13 |P2_11        |                |               |105   |1[11]|    |RXD |    |A2     |      |        |       |       |CTOUT_5
