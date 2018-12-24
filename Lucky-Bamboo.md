@@ -1,4 +1,4 @@
-Lucky Bamboo (previously Orchid) is the code name for a Bluetooth transceiver neighbor which is equipped with four ADF7242 ICs. 
+Lucky Bamboo is the code name for a Bluetooth transceiver neighbor which is equipped with four ADF7242 ICs. 
 
 ## Pin usage
 
