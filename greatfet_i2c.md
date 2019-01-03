@@ -31,7 +31,7 @@ i2c status:
 0x40
 
 ```
-Transmits bytes '0x01', 0x02, and 0x15 to an I2C device with address 0x40 (Crocus in this case), receives 2 bytes in response, and displays the results.
+Transmits bytes '0x01', '0x02', and '0x15' to an I2C device with address 0x40 (Crocus in this case), receives 2 bytes in response, and displays the results.
 
 ## API 
 
