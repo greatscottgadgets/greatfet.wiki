@@ -12,22 +12,26 @@ SCL     |I2C0_SCL|J2.40
 [scan(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L49) - scans the GreatFET I2C Bus for connected I2C devices
 
 ```
-$ greatfet_i2c -z
+$ gf i2c -z
 Working address(es):
 0x40
 0x41
 ```
 
-[transmit(GreatFET, address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L57) - sends/receives data over the I2C bus to/from a device with the specified address, data, and number of bytes to receive
+[transmit(GreatFET, address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L57) - sends/receives data over the I2C bus to/from a device with the specified data, address, and number of bytes to receive
 
 ```
-$ greatfet_i2c -t J -a 0x40 -r 1 -v
+$ gf i2c 0x01 0x02 0x15 -a 0x40 -r 2 -v
 Trying to find a GreatFET device...
-GreatFET One found. (Serial number: 0000000000000000xxxxxxxxxxxxxxxx)
+GreatFET One found. (Serial number: 000057cc67e630318c57)
 received bytes:
-0x4a
+0x15
+0x15
+i2c status:
+0x40
+
 ```
-Transmits 'J' to an I2C device with address 0x40, receives 1 byte in response, and shows the results in the console
+Transmits bytes '0x01', 0x02, and 0x15 to an I2C device with address 0x40 (Crocus in this case), receives 2 bytes in response, and displays the results.
 
 ## API 
 
