@@ -33,4 +33,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x109  | spi | communication as SPI master
 | 0x10A  | leds | control over a given board's LEDs
 | 0x10B  | jtag | functions for debugging over JTAG |
-| 0x10C  | msp430_jtag | MSP430 specific JTAG functions |
+| 0x10C  | jtag_msp430 | MSP430 specific JTAG functions |
