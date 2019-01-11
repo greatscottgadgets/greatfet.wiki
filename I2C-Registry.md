@@ -1,15 +1,19 @@
-The following I2C addresses (in 8-bit format) are reserved by certain neighbors:
+The following I2C addresses (in 7-bit format) are reserved by the I2C specification or by certain neighbors:
 
-address   | neighbor
-----------|---------
-0x00      | reserved, general call
-0x01      | reserved, start byte
-0x02-0x03 | reserved, CBUS
-0x04-0x05 | reserved, different bus formats
-0x06-0x07 | reserved, future purposes
-0x08-0x0F | reserved, high speed master code
-0x20-0x21 | Operacake (HackRF add-on in optional neighbor mode)
-0x40-0x41 | [Crocus](Crocus)
-0x4C-0x4F | [Narcissus](Narcissus)
-0xF0-0xF7 | reserved, 10-bit slave addressing
-0xFA-0xFF | reserved, future purposes
+address   | R/W | neighbor
+----------|-----|---------
+0x00      |  W  | reserved, general call
+0x00      |  R  | reserved, start byte
+0x01      |     | reserved, CBUS
+0x02      |     | reserved, different bus formats
+0x03      |     | reserved, future purposes
+0x04-0x07 |     | reserved, high speed master code
+0x18-0x1f |     | Operacake (HackRF add-on in optional neighbor mode)
+0x20      |     | [Crocus](Crocus)
+0x26-0x27 |     | [Narcissus](Narcissus)
+0x78-0x7B |     | reserved, 10-bit slave addressing
+0x7C-0x7F |  R  | reserved, device ID
+
+Looking for known I2C addresses for things other than GreatFET neighbors? Check out [Adafruit's handy list](https://learn.adafruit.com/i2c-addresses/the-list).
+
+Confused about 7-bit vs. 8-bit I2C addresses? So is everyone! We try to use 7-bit addresses whenever possible because that is how they are [specified](https://www.nxp.com/docs/en/user-guide/UM10204.pdf).  Total Phase has a [nice article](https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing) on the subject that we suggest reading to make sense of it all.
