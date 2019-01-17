@@ -9,35 +9,52 @@ SCL     |I2C0_SCL|J2.40
 
 ## Example Usage
 
-[scan(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L49) - scans the GreatFET I2C Bus for connected I2C devices
+[scan(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L67) - scans the GreatFET I2C Bus for connected I2C devices and displays responses from 7-bit addresses.
 
 ```
 $ gf i2c -z
-Working address(es):
-0x40
-0x41
+I2C address(es):
+0x0 W
+0x20 W
+0x20 R
+0x7c W
+
+******** W/R bit set at each valid address ********
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00: W- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+20: WR -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+70: -- -- -- -- -- -- -- -- -- -- -- -- W- -- -- --
+
 ```
 
-[transmit(GreatFET, address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L57) - sends/receives data over the I2C bus to/from a device with the specified data, address, and number of bytes to receive
+[read(GreatFET, address, receive_length, log_function)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L50) - reads a 'receive_length' amount of bytes over the I2C bus from a device with the specified 7-bit address. Optionally displays results.
+
+[write(GreatFET, address, data, log_function)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/commands/greatfet_i2c.py#L60) - writes bytes over the I2C bus to a device with the specified 7-bit address. Optionally displays results.
 
 ```
-$ gf i2c 0x01 0x02 0x15 -a 0x40 -r 2 -v
+$ gf i2c -a 0x20 -w 0x01 0x02 0x03 -r 2 -v
 Trying to find a GreatFET device...
 GreatFET One found. (Serial number: 000057cc67e630318c57)
-received bytes:
-0x15
-0x15
-i2c status:
-0x40
-
+Writing to address 0x20
+I2C write status: 0x18
+Bytes received from address 0x20:
+0x3
+0x3
+I2C read status: 0x40
 ```
-Transmits bytes '0x01', '0x02', and '0x15' to an I2C device with address 0x40 (Crocus in this case), receives 2 bytes in response, and displays the results.
+Transmits bytes '0x01', '0x02', and '0x03' to an I2C device with address 0x20 (Crocus in this case), receives 2 bytes in response, and displays the results.
 
 ## API 
 
-* [I2CDevice(GreatFET, address)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_device.py#L8) - class representation of an I2C device that can send/receive data over the GreatFET I2C bus using the given address  
-  * [transmit(data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_device.py#L40) - takes the I2C device address and passes that along to I2CBus.transmit(address, ...)
-* [I2CBus(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L8) - class representation of a GreatFET I2C bus  
-  * [attach_device(I2CDevice)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L46) - attaches a given I2C device to this bus.  
-  * [transmit(address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L61) - sends data over the I2C bus to the address specified by the I2CDevice, and optionally recieves a 'receive_length' amount data in response.  
-  * [scan()](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L102) - returns the address(es) of working I2C devices connected to the GreatFET I2C bus.
+  * [I2CDevice(GreatFET, address)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_device.py#L8) - class representation of an I2C device that can send/receive data over the GreatFET I2C bus using the given address  
+  * [I2CBus(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L8) - class representation of a GreatFET I2C bus  
+  * [attach_device(I2CDevice)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L41) - attaches a given I2C device to this bus.  
+  * [read(address, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L54) - reads data from the I2C bus.
+  * [write(address, data)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L81) - writes data to the I2C bus.
+  * [transmit(address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L99) - wrapper function for back to back TX/RX.
+  * [scan()](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L117) - TX/RX over the I2C bus, and receives ACK/NAK in response for valid/invalid addresses.
