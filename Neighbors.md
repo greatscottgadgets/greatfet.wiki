@@ -12,7 +12,7 @@
 * Heliopsis: googly eyes
 * [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
 * weather station
-* Jasmine: Lithium Polymer battery pack/charger
+* [Jasmine](Jasmine): Lithium Polymer battery pack/charger
 * [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
 * [Lily](Lily): RF power detector
 * Magnolia: TDR, dual ethernet (LAN tap)
