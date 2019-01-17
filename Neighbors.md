@@ -40,7 +40,6 @@
 * SX1257 (SDR, no FPGA needed)
 * SD card
 * clock generator (for multi-HackRF)
-* RF power detector
 * ultrasound
 * USB Type-C sniffer
 * LCD
