@@ -20,6 +20,7 @@
 * [Lucky Bamboo](Lucky-Bamboo): quadruple 2.4 GHz ADF7242 transceiver for monitoring Bluetooth LE advertising channels
 * [Orchid](Orchid): Breakout board for common hardware hacking interfaces
 * [Peony](Peony): SDR based on AT86RF215IQ
+* [Quince](Quince): 2.4 GHz SDR using 1 bit ADC over SGPIO
 
 # rough ideas
 
