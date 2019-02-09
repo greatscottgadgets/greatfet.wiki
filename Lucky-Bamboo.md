@@ -4,14 +4,14 @@ Lucky Bamboo is the code name for a Bluetooth transceiver neighbor which is equi
 
 signal  | pin     | alt1  | alt2
 --------|---------|-------|-----
-SPORT receive data 1    | J2.36   | J2.18 | 
-SPORT receive data 2    | J1.07   | J1.13 | 
-SPORT receive data 3     | J2.33     | J2.29 | 
-SPORT receive data 4       |    J1.30     | J1.37 | 
-SPORT CLK 1       |     J1.21    |     | 
-SPORT CLK 2       |    J1.26     |     | 
-SPORT CLK 3       |    J1.25     |     | 
-SPORT CLK 4       |    J1.32     |      | 
+SPORT receive data 1    | J2.36 (SGPIO4)   | J2.18 (SGPIO14) | 
+SPORT receive data 2    | J1.07 (SGPIO7)   | J1.13 (SGPIO15) | 
+SPORT receive data 3     | J2.33 (SGPIO6)     | J2.29 (SGPIO7) | 
+SPORT receive data 4       |    J1.30 (SGPIO3)     | J1.37 (SGPIO13) | 
+SPORT CLK 1       |     J1.21 (SGPIO8)    |     | 
+SPORT CLK 2       |    J1.26 (SGPIO9)     |     | 
+SPORT CLK 3       |    J1.25 (SGPIO10)     |     | 
+SPORT CLK 4       |    J1.32 (SGPIO11)     |      | 
 SPI CS 1       |     J2.09    | J2.07 |
 SPI CS 2       |     J1.14    | J1.16 |
 SPI CS 3       |     J2.37    | J2.28 |
