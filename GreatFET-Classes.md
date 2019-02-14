@@ -21,6 +21,7 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x0  | core  | core device identification functionality | Link 
 | 0x1  | firmware | verbs for working with/updating device firmware  | Link 
 | 0x10  | debug | debug utilities | Link
+| 0x11  | selftest | utilities for self-testing libgreat-based boards |
 | 0x100  | example | example verbs meant to illustrate the comms protocol | 
 | 0x101  | spi_flash | verbs for programming SPI flashes | 
 | 0x102  | heartbeat | control the GreatFET's idle/"heartbeat" LED | 
