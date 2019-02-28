@@ -35,3 +35,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x10A  | leds | control over a given board's LEDs
 | 0x10B  | jtag | functions for debugging over JTAG |
 | 0x10C  | jtag_msp430 | MSP430 specific JTAG functions |
+| 0x10D  | logic_analyzer | Use SGPIO interface as a logic analyzer |
