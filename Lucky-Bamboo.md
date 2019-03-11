@@ -14,7 +14,7 @@ SPORT CLK 3       |    J1.25 (SGPIO10)     |     |
 SPORT CLK 4       |    J1.32 (SGPIO11)     |      | 
 SPI CS 1       |     J2.09    | J2.07 |
 SPI CS 2       |     J1.14    | J1.16 |
-SPI CS 3       |     J2.37    | J2.28 |
+SPI CS 3       |     J2.31    | J2.24 |
 SPI CS 4       |     J1.34    | J1.33 |
 SPI CLK       |    J1.38     |     |
 SPI SI       |     J1.39    |      |
@@ -25,7 +25,7 @@ RF switch 3       |    J2.25     |       |
 RF switch 4       |    J2.27     |       | 
 IRQ1 1       |   J2.15      | 2x4 header      | 
 IRQ1 2       |    J1.18     |   2x4 header    | 
-IRQ1 3       |    J2.38     |    2x4 header   | 
+IRQ1 3       |    J2.34     |    2x4 header   | 
 IRQ1 4       |    J1.35     |   2x4 header    | 
 IRQ2/TRFS 1       |   J2.16      | 2x4 header      | 
 IRQ2/TRFS 2       |    J1.3     |   2x4 header    | 
