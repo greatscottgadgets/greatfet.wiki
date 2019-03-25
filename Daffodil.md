@@ -2,9 +2,9 @@ Daffodil is the code name for the Solderless Breadboard Neighbor for GreatFET.  
 
 ## Solderless Breadboard Compatibility
 
-Daffodil is designed for the Parallax 700-00012 solderless breadboard.  The breadboard has an adhesive pad on the bottom that can be stuck onto Daffodil.  There is no electrical connection through the bottom of the breadboard.
+Daffodil is designed for the [SparkFun Electronics PRT-12047 solderless breadboard](https://www.sparkfun.com/products/12047) The breadboard has an adhesive pad on the bottom that can be stuck onto Daffodil.  There is no electrical connection through the bottom of the breadboard.
 
-Another solderless breadboard that fits is Pololu 1490.
+Other solderless breadboards that fit are: Pololu 1490; Parallax 700-00012
 
 ## Pin Usage
 
