@@ -23,11 +23,11 @@ RF switch 1       |   J2.19      |       |
 RF switch 2       |    J2.23     |       | 
 RF switch 3       |    J2.25     |       | 
 RF switch 4       |    J2.27     |       | 
-IRQ1 1       |   J2.15      | 2x4 header      | 
-IRQ1 2       |    J1.18     |   2x4 header    | 
-IRQ1 3       |    J2.34     |    2x4 header   | 
-IRQ1 4       |    J1.35     |   2x4 header    | 
-IRQ2/TRFS 1       |   J2.16      | 2x4 header      | 
-IRQ2/TRFS 2       |    J1.3     |   2x4 header    | 
-IRQ2/TRFS 3       |    J2.35     |    2x4 header   | 
-IRQ2/TRFS 4       |    J1.28     |   2x4 header    | 
+IRQ1 1       |   2x4 header      |   J2.15    | 
+IRQ1 2       |    2x4 header     |   J1.18     | 
+IRQ1 3       |    2x4 header     |    J2.34   | 
+IRQ1 4       |    2x4 header     |   J1.35    | 
+IRQ2/TRFS 1       |   2x4 header      | J2.16      | 
+IRQ2/TRFS 2       |    2x4 header     |   J1.3    | 
+IRQ2/TRFS 3       |    2x4 header     |    J2.35   | 
+IRQ2/TRFS 4       |    2x4 header     |   J1.28    | 
