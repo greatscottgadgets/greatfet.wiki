@@ -2,7 +2,7 @@ Lucky Bamboo is the code name for a Bluetooth transceiver neighbor which is equi
 
 ## Pin usage
 
-signal  | pin     | alt1  | alt2
+signal  | default pin     | alt1  | alt2
 --------|---------|-------|-----
 SPORT receive data 1    | J2.36 (SGPIO4)   | J2.18 (SGPIO14) | 
 SPORT receive data 2    | J1.07 (SGPIO7)   | J1.13 (SGPIO15) | 
