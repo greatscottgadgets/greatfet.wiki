@@ -7,7 +7,7 @@
 # some progress made
 
 * Edelweiss: CC1310
-* [Foxglove](Foxglove): level shifter/logic analyzer/TOAD/glitch
+* [Foxglove](Foxglove): advanced level shifting and probing
 * [Gladiolus](Gladiolus): IR
 * Heliopsis: googly eyes
 * [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
