@@ -13,7 +13,7 @@ address   | R/W | neighbor
 0x26-0x27 |     | [Narcissus](Narcissus)
 0x78-0x7B |     | reserved, 10-bit slave addressing
 0x7C-0x7F |  R  | reserved, device ID
-
+0x3D      |     | [Jasmine](Jasmine)
 Looking for known I2C addresses for things other than GreatFET neighbors? Check out [Adafruit's handy list](https://learn.adafruit.com/i2c-addresses/the-list).
 
 Confused about 7-bit vs. 8-bit I2C addresses? So is everyone! We try to use 7-bit addresses whenever possible because that is how they are [specified](https://www.nxp.com/docs/en/user-guide/UM10204.pdf).  Total Phase has a [nice article](https://www.totalphase.com/support/articles/200349176-7-bit-8-bit-and-10-bit-I2C-Slave-Addressing) on the subject that we suggest reading to make sense of it all.
