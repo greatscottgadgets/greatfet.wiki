@@ -35,6 +35,7 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x10A  | leds | control over a given board's LEDs
 | 0x10B  | jtag | functions for debugging over JTAG
 | 0x10C  | jtag_msp430 | MSP430 specific JTAG functions
-| 0x10D  | logic_analyzer | Use SGPIO interface as a logic analyzer
+| 0x10D  | logic_analyzer | allows one to use the GreatFET's SGPIO interface as a logic analyzer
 | 0x10E  | sdir | Functionality for Software Defined Infrared
 | 0x10F  | usbproxy | Firmware functionality supporting USBProxy
+| 0x110  | pattern_generator | allows one to use the GreatFET's SGPIO interface as a pattern generator
