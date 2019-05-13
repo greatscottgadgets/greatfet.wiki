@@ -14,7 +14,6 @@ address   | R/W | neighbor
 0x3D      |     | [Jasmine](Jasmine)
 0x78-0x7B |     | reserved, 10-bit slave addressing
 0x7C-0x7F |  R  | reserved, device ID
-0x57      |     | [Gladiolus](Gladiolus) EEPROM
 
 
 Looking for known I2C addresses for things other than GreatFET neighbors? Check out [Adafruit's handy list](https://learn.adafruit.com/i2c-addresses/the-list).
