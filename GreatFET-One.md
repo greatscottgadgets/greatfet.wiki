@@ -7,7 +7,7 @@ Features:
 * Bonus row of 20 male pins (J7)
 * 4 indicator LEDs
 * 2 buttons, primarily for development (DFU and RESET, just like HackRF One)
-* Full Speed USB port (USB1) for connection to a target (like [Facedancer](http://travisgoodspeed.blogspot.com/2012/07/emulating-usb-devices-with-python.html))
+* Full Speed USB port (USB1) for connection to a target (for [Facedancer](https://github.com/usb-tools/Facedancer))
 * Power switching for use of USB1 as either host or device
 * Real Time Clock with crystal
 * 3.3 V regulator that can supply some power to neighbors
