@@ -22,6 +22,7 @@
 * [Peony](Peony): SDR based on AT86RF215IQ
 * [Quince](Quince): 2.4 GHz SDR using 1 bit ADC over SGPIO
 * Rhododendron: Hi-Speed USB passive sniffer
+* Stellaria: experimental random number generator
 
 # rough ideas
 
