@@ -12,6 +12,7 @@ address   | R/W | neighbor
 0x20      |     | [Crocus](Crocus)
 0x26-0x27 |     | [Narcissus](Narcissus)
 0x3D      |     | [Jasmine](Jasmine)
+0x60      |     | [Gladiolus](Gladiolus)
 0x78-0x7B |     | reserved, 10-bit slave addressing
 0x7C-0x7F |  R  | reserved, device ID
 
