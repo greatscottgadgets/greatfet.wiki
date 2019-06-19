@@ -114,7 +114,7 @@ It may help to consider an example RPC with the following meta-data:
 
 ```C
 { .name = "sum_polar", .handler = example_verb_sum_polar, .in_signature = "<*(II)",
-   .out_signature = "<II", .in_param_names = "magnitudes_and_angles", .out_param_names = "sum_manitude, sum_angle",
+   .out_signature = "<II", .in_param_names = "magnitudes_and_angles", .out_param_names = "sum_magnitude, sum_angle",
    .doc = "Sums together a collection of polar coordinates." },
 ```
 
