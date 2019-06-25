@@ -10,6 +10,7 @@ address   | R/W | neighbor
 0x04-0x07 |     | reserved, high speed master code
 0x18-0x1f |     | Operacake (HackRF add-on in optional neighbor mode)
 0x20      |     | [Crocus](Crocus)
+0x21      |     | [Foxglove](Foxglove)
 0x26-0x27 |     | [Narcissus](Narcissus)
 0x3D      |     | [Jasmine](Jasmine)
 0x60      |     | [Gladiolus](Gladiolus)
