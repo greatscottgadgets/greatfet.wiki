@@ -40,3 +40,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x10F  | usbproxy | Firmware functionality supporting USBProxy
 | 0x110  | pattern_generator | allows one to use the GreatFET's SGPIO interface as a pattern generator
 | 0x111  | adc | analog to digital converter functionality
+| 0x112  | uart | functionality for talking 'serial'
