@@ -7,7 +7,7 @@
 # some progress made
 
 * Edelweiss: CC1310
-* [Foxglove](Foxglove): advanced level shifting and probing
+* [Foxglove](Foxglove): advanced level shifting and probing  (support for +/- 12v would be awesome...)
 * [Gladiolus](Gladiolus): IR
 * Heliopsis: googly eyes
 * [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
@@ -33,8 +33,9 @@
 * magstripe
 * barcode
 * dual cc1101
-* cc12xx?
-* dual CAN
+* cc1200 + cc2500 for rfcat-like functionality in Sub-GHz and 2.5 GHz
+* cc1352 for WiFi, BLE 5, Zigbee, Thread, Wireless M-Bus, 802.15.4g, 6LoWPAN, KNX RF, Wi-SUN®, and 2FSK/4FSK proprietary protocols
+* Fieldbus Neighbor with CAN, RS-232, TIA-422, TIA-485 (possibly support for two of these neighbors operating at the same time for MitM and other dual interface abilities)
 * ODB-II ?
 * DTMF
 * NFC/RFID
