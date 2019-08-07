@@ -6,7 +6,7 @@
 
 # some progress made
 
-* Edelweiss: CC1310
+* Edelweiss: CC1310  (depending on progress, could consider newer cc1352 that supports more)
 * [Foxglove](Foxglove): advanced level shifting and probing  (support for +/- 12v would be awesome...)
 * [Gladiolus](Gladiolus): IR
 * Heliopsis: googly eyes
