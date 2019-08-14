@@ -42,3 +42,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x111  | adc | analog to digital converter functionality
 | 0x112  | uart | functionality for talking 'serial'
 | 0x113  | usb_analysis | functionality for USB analysis e.g. with Rhododendron
+| 0x114  | swra124 | debugging/programming for TI cc111x, cc243x, and cc251x
