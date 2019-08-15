@@ -55,3 +55,4 @@
 * mmWave sensor/radar
 * energy harvesting (buck/boost)
 * USB Type-C power delivery, accessory mode, alternate mode breakout/sniff/hack
+* Seeed Grove base
