@@ -3,6 +3,7 @@
 * [Begonia](Begonia): a GIMME for GreatFET
 * [Crocus](Crocus): nRF24L01+
 * [Daffodil](Daffodil): through-hole prototyping
+* [Scorzonera](https://github.com/miek/scorzonera): interface for FLIR PM-series thermal cameras (AM7969 & RS232)
 
 # some progress made
 
