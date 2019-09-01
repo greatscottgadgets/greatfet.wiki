@@ -2,15 +2,17 @@ This guide will help you design a neighbor, an add-on board for GreatFET.
 
 # Use the Template
 
-The easiest way to get started is to copy neighbor-template from the repository and use KiCad to edit the design.  The template is a four layer PCB, so you may want to delete the inner two layers under Layer Setup to make a two layer neighbor.
+The easiest way to get started is to copy the [neighbor-template](https://github.com/greatfet-hardware/neighbor-template) and use KiCad to edit the design.  The template is a four layer PCB, so you may want to delete the inner two layers under Layer Setup to make a two layer neighbor.
 
 #  Required Elements
 
-Every neighbor should connect to both of the two 2x20, 2.54mm pin headers (J1 and J2) on GreatFET.  You can use female stackable headers mounted on the top of your neighbor, or you can use male headers mounted on the bottom if you do not want your neighbor to be stackable.  For mechanical stability, use 2x20 headers (not headers with fewer pins) even if you don't need to use very many pins.  (TODO: stackable header component recommendations)
+Every neighbor should connect to both of the 2x20, 2.54mm pin headers (J1 and J2) on GreatFET.  You can use female stackable headers mounted on the top of your neighbor, or you can use male headers mounted on the bottom if you do not want your neighbor to be stackable.  For mechanical stability, use 2x20 headers (not headers with fewer pins) even if you don't need to use very many pins.
 
-Except for VBUS, all pins on the neighbor interface are referenced to 3.3 V.
+Our favorite header part is Samtec SSQ-120-23-G-D, but it is a bit expensive due to the gold plating and low insertion force features.  Any female header from the Samtec SSQ series with 10 mm post length (e.g. SSQ-120-03-T-D) should be fine.  To get the correct post length, look for a "3" in the last numeric position of the part number (SSQ-xxx-x3-x-x).  An important feature of the SSQ series is that the posts have a square cross sections.  We have experienced unreliable connections with lower cost headers that have flat, rectangular post cross sections.
 
-You may power your neighbor from the 3.3 V supply (VCC) provided by the GreatFET, but neighbors may draw a total of only 150 mA from this supply.  If you need more current or a different voltage, use VBUS (the 5 V power supply from the USB host) and implement your own voltage regulation.
+Except for +5V, all pins on the neighbor interface are referenced to 3.3 V.
+
+You may power your neighbor from the 3.3 V supply (VCC) provided by the GreatFET, but neighbors may draw a total of only 150 mA from this supply.  If you need more current or a different voltage, use +5V on J2 and implement your own voltage regulation.
 
 # Bonus Row
 
