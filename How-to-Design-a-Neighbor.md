@@ -12,7 +12,7 @@ Our favorite header part is Samtec SSQ-120-23-G-D, but it is a bit expensive due
 
 Except for +5V, all pins on the neighbor interface are referenced to 3.3 V.
 
-You may power your neighbor from the 3.3 V supply (VCC) provided by the GreatFET, but neighbors may draw a total of only 150 mA from this supply.  If you need more current or a different voltage, use +5V on J2 and implement your own voltage regulation.
+You may power your neighbor from the 3.3 V supply (VCC) provided by the GreatFET, but a stack of neighbors may draw a total of only 150 mA from this supply.  If you need more current or a different voltage, use +5V on J2 and implement your own voltage regulation.  As a general rule, if your neighbor draws more than 50 mA consider adding your own voltage regulation to ensure that other neighbors are able to draw from VCC.
 
 # Bonus Row
 
