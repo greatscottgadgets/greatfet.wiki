@@ -25,6 +25,7 @@
 * Rhododendron: Hi-Speed USB passive sniffer
 * Stellaria: experimental random number generator
 * Tulip: an awesome blinky neighbor
+* Ursinia: Seeed Grove base
 
 # rough ideas
 
@@ -56,4 +57,3 @@
 * mmWave sensor/radar
 * energy harvesting (buck/boost)
 * USB Type-C power delivery, accessory mode, alternate mode breakout/sniff/hack
-* Seeed Grove base
