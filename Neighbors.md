@@ -12,7 +12,6 @@
 * [Gladiolus](Gladiolus): IR
 * Heliopsis: googly eyes
 * [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
-* weather station
 * [Jasmine](Jasmine): Lithium Polymer battery pack/charger
 * [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
 * [Lily](Lily): RF power detector
@@ -57,3 +56,4 @@
 * mmWave sensor/radar
 * energy harvesting (buck/boost)
 * USB Type-C power delivery, accessory mode, alternate mode breakout/sniff/hack
+* weather station
