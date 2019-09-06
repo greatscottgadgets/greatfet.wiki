@@ -1,1 +1,3 @@
-Jasmine is a Lithium Polymer battery pack and charging circuit for GreatFET.
+This page is deprecated and may be removed.
+
+Information about Jasmine is now in its [own repository](https://github.com/greatfet-hardware/jasmine).

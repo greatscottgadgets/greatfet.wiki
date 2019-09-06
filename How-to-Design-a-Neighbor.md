@@ -36,10 +36,10 @@ An extra-neighborly neighbor is stackable and allows the user maximum flexibilit
 
 Unfortunately not all neighbors will be electrically compatible with each other even if they fit together mechanically, but there are some things you can do to maximize compatibility.
 
-If you have an option to use I2C as the primary interface to your neighbor, use it and configure your neighbor with an I2C address that is unused by other neighbors.  [Register](I2C-Registry) your I2C address on this wiki.  If you can provide solderable jumpers or some other means for a user to reconfigure the I2C address on your neighbor, do so.  This could allow a user to solve unforeseen conflicts or to use multiple copies of your neighbor simultaneously.  See [Crocus](Crocus) for an example.  Document your I2C address in 7-bit format even if the datasheet for your I2C part uses 8-bit format.
+If you have an option to use I2C as the primary interface to your neighbor, use it and configure your neighbor with an I2C address that is unused by other neighbors.  [Register](I2C-Registry) your I2C address on this wiki.  If you can provide solderable jumpers or some other means for a user to reconfigure the I2C address on your neighbor, do so.  This could allow a user to solve unforeseen conflicts or to use multiple copies of your neighbor simultaneously.  See [Crocus](https://github.com/greatfet-hardware/crocus) for an example.  Document your I2C address in 7-bit format even if the datasheet for your I2C part uses 8-bit format.
 
-Solder jumpers can also be used to provide alternative pin selections for any pin.  See [Begonia](Begonia) for an example.
+Solder jumpers can also be used to provide alternative pin selections for any pin.  See [Begonia](https://github.com/greatfet-hardware/begonia) for an example.
 
-If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  See [Crocus](Crocus) for an example.
+If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  See [Crocus](https://github.com/greatfet-hardware/crocus) for an example.
 
 Use no more power than you need.  Stacked neighbors may only draw a total of 150 mA from the 3.3 V supply, so a power hungry neighbor may be incompatible.

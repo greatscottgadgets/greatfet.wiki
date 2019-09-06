@@ -1,26 +1,26 @@
 # already designed
 
-* [Begonia](Begonia): a GIMME for GreatFET
-* [Crocus](Crocus): nRF24L01+
-* [Daffodil](Daffodil): through-hole prototyping
+* [Begonia](https://github.com/greatfet-hardware/begonia): a GIMME for GreatFET
+* [Crocus](https://github.com/greatfet-hardware/crocus): nRF24L01+
+* [Daffodil](https://github.com/greatfet-hardware/daffodil): through-hole prototyping
 * [Scorzonera](https://github.com/miek/scorzonera): interface for FLIR PM-series thermal cameras (AM7969 & RS232)
 
 # some progress made
 
 * Edelweiss: CC1310  (depending on progress, could consider newer cc1352 that supports more)
-* [Foxglove](Foxglove): advanced level shifting and probing  (support for +/- 12v would be awesome...)
-* [Gladiolus](Gladiolus): IR
+* [Foxglove](https://github.com/greatfet-hardware/foxglove): advanced level shifting and probing  (support for +/- 12v would be awesome...)
+* [Gladiolus](https://github.com/greatfet-hardware/gladiolus): IR
 * Heliopsis: googly eyes
 * [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
-* [Jasmine](Jasmine): Lithium Polymer battery pack/charger
+* [Jasmine](https://github.com/greatfet-hardware/jasmine): Lithium Polymer battery pack/charger
 * [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
-* [Lily](Lily): RF power detector
+* [Lily](https://github.com/greatfet-hardware/lily): RF power detector
 * Magnolia: TDR, dual ethernet (LAN tap)
 * Narcissus: a jig for testing GreatFET One
-* [Lucky Bamboo](Lucky-Bamboo): quadruple 2.4 GHz ADF7242 transceiver for monitoring Bluetooth LE advertising channels
+* [Lucky Bamboo](https://github.com/greatfet-hardware/luckybamboo): quadruple 2.4 GHz ADF7242 transceiver for monitoring Bluetooth LE advertising channels
 * [Orchid](Orchid): Breakout board for common hardware hacking interfaces
 * [Peony](Peony): SDR based on AT86RF215IQ
-* [Quince](Quince): 2.4 GHz SDR using 1 bit ADC over SGPIO
+* [Quince](https://github.com/greatfet-hardware/quince): 2.4 GHz SDR using 1 bit ADC over SGPIO
 * Rhododendron: Hi-Speed USB passive sniffer
 * Stellaria: experimental random number generator
 * Tulip: an awesome blinky neighbor
