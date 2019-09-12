@@ -1,4 +1,4 @@
-# Getting a GreatFET object in Python
+# Getting a GreatFET object
 
 A GreatFET object may be created with the following Python code:
 ```python
