@@ -1,0 +1,52 @@
+# Getting a GreatFET object in Python
+
+A GreatFET object may be created with the following Python code:
+```python
+import greatfet
+
+gf = greatfet.GreatFET()
+```
+`gf shell` will do this automatically before spawning an IPython instance. `greatfet.GreatFET()` can also take the same keyword arguments as PyUSB's `usb.find()`, to allow specifying a device e.g. by serial number.
+
+# Using APIs
+
+[LibGreat](https://github.com/greatscottgadgets/libgreat) provides the general comms API for talking to LibGreat devices. 
+
+Generically, APIs can be accessed in Python as `gf.apis.<api_name>`, e.g. `gf.apis.firmware`, for the firmware API. Alternatively, the same objects can be accessed by API names as strings via the `gf.comms.apis` dict.
+
+Some APIs are also additionally exposed as "interfaces" on a GreatFET object, e.g. `gf.<interface>`. These are primarily for convenience—they provide default configurations and simplified interfaces for their relevant APIs.
+
+Some APIs also have command line tools as helpers. These will be subcommands of `greatfet` (which can be shortened to `gf`). Invoking `greatfet` without any arguments will list the currently supported subcommands.
+
+## GPIO
+Controls the GPIO peripheral. There is a convenience interface available as `gf.gpio`.
+
+`gf.gpio.read_pin_state((1, 6))` will read the logic value for GPIO pin 1[6] (pin mappings for peripherals can be found [temporarily here](https://gf.ktemkin.com))
+Likewise `gf.gpio.set_pin_state((1, 6), 0)` can be used to set the same pin to logic low.
+
+## Logic Analyzer
+
+For logic analysis. Easiest from the command-line helper. For example:
+```sh
+$ greatfet logic -p out.sr -f 1M
+```
+This will sample at 1MSPS, and output a Sigrok-compatible file as `out.sr`.
+
+## UART
+
+For talking "serial" / UART. It has a command-line helper tool available, and a convenience interface as `gf.uart`.
+
+If you happen to have a USB-serial converter handy, then you can test it out by connecting TXD, RXD, and GND of the USB-serial converter to J1 P34, J1 P33, and any available ground pin (like J1 P1) respectively. Then you can simply run `greatfet uart`, and e.g. on Linux, `dterm /dev/ttyUSB0 115200`. Typing in either terminal will show the respective characters on the other. 
+
+Naturally, all of the same functionality can be used from Python via the `uart` interface:
+```python
+import greatfet
+gf = greatfet.GreatFET()
+data = gf.uart.read()
+gf.uart.write(b"Hello, world!")
+```
+
+## I²C
+Class for communication over I²C buses. Can be used from Python, e.g. `gf.i2c.scan()`, or with the command-line helper, e.g. `gf i2c --scan`.
+
+
