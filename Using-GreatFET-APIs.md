@@ -38,9 +38,11 @@ Likewise `gf.gpio.set_pin_state((1, 6), 0)` can be used to set the same pin to l
 
 For logic analysis. Easiest from the command-line helper. For example:
 ```sh
-$ greatfet logic -p out.sr -f 1M
+$ greatfet logic -p out.sr -f 2M -n 4
 ```
-This will sample at 1MSPS, and output a Sigrok-compatible file as `out.sr`.
+This will sample 4 channels at 2MSPS, and output a Sigrok-compatible file as `out.sr`.
+
+The default pin mappings are, from channel 0 to channel 15: J1_P4, J1_P6, J1_P28, J2_P36, J2_P34, J2_P33, J1_P7, J1_P34, J2_P9, J1_P25, J1_P32, J1_P31, J2_P3, J1_P3, J1_P5.
 
 ## UART
 
