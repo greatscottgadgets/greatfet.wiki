@@ -48,7 +48,7 @@ The default pin mappings are, from channel 0 to channel 15: J1_P4, J1_P6, J1_P28
 
 For talking "serial" / UART. It has a command-line helper tool available, and a convenience interface as `gf.uart`.
 
-If you happen to have a USB-serial converter handy, then you can test it out by connecting TXD, RXD, and GND of the USB-serial converter to J1 P34, J1 P33, and any available ground pin (like J1 P1) respectively. Then you can simply run `greatfet uart`, and e.g. on Linux, `dterm /dev/ttyUSB0 115200`. Typing in either terminal will show the respective characters on the other. 
+If you happen to have a USB-serial converter handy, then you can test it out by connecting TXD, RXD, and GND of the USB-serial converter to J1_P34, J1_P33, and any available ground pin (like J1_P1) respectively. Then you can simply run `greatfet uart`, and e.g. on Linux, `dterm /dev/ttyUSB0 115200`. Typing in either terminal will show the respective characters on the other. 
 
 Naturally, all of the same functionality can be used from Python via the `uart` interface:
 ```python
