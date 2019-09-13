@@ -20,6 +20,14 @@ Some APIs are also additionally exposed as "interfaces" on a GreatFET object, e.
 
 Some APIs also have command line tools as helpers. These will be subcommands of `greatfet` (which can be shortened to `gf`). Invoking `greatfet` without any arguments will list the currently supported subcommands.
 
+## Debugging
+
+In the event that something does not goes as expected, you can run `greatfet dmesg` on the command line to get a log of events that have occured on the GreatFET. From Python, you can run `gf.read_debug_ring()` to get a string object for the same text.
+
+The debug ring-buffer persists across soft resets (including e.g. firmware flashes), but *not* across hard-resets, like pressing the reset button or unplugging and replugging the device.
+
+`gf.apis.debug.peek` and `gf.apis.debug.poke` can also be used to read from and write to raw memory addresses, for advanced debugging.
+
 ## GPIO
 Controls the GPIO peripheral. There is a convenience interface available as `gf.gpio`.
 
