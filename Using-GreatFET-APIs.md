@@ -14,6 +14,8 @@ gf = greatfet.GreatFET()
 
 Generically, APIs can be accessed in Python as `gf.apis.<api_name>`, e.g. `gf.apis.firmware`, for the firmware API. Alternatively, the same objects can be accessed by API names as strings via the `gf.comms.apis` dict.
 
+On the command line, you can list the APIs supported by a GreatFET with `greatfet info -A`.
+
 Some APIs are also additionally exposed as "interfaces" on a GreatFET object, e.g. `gf.<interface>`. These are primarily for convenience—they provide default configurations and simplified interfaces for their relevant APIs.
 
 Some APIs also have command line tools as helpers. These will be subcommands of `greatfet` (which can be shortened to `gf`). Invoking `greatfet` without any arguments will list the currently supported subcommands.
