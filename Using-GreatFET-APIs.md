@@ -36,7 +36,7 @@ Likewise `gf.gpio.set_pin_state((1, 6), 0)` can be used to set the same pin to l
 
 ## Logic Analyzer
 
-For logic analysis. Easiest from the command-line helper. For example:
+The logic analysis functionality is easiest from the command-line helper. For example:
 ```sh
 $ greatfet logic -p out.sr -f 2M -n 4
 ```
@@ -56,7 +56,7 @@ The default pin mappings are the same as the mappings for logic analysis: from c
 
 ## UART
 
-For talking "serial" / UART. It has a command-line helper tool available, and a convenience interface as `gf.uart`.
+This class can be used to talk "serial", and has both a command-line helper tool available and a convenience interface as `gf.uart`.
 
 If you happen to have a USB-serial converter handy, then you can test it out by connecting TXD, RXD, and GND of the USB-serial converter to J1_P34, J1_P33, and any available ground pin (like J1_P1) respectively. Then you can simply run `greatfet uart`, and e.g. on Linux, `dterm /dev/ttyUSB0 115200`. Typing in either terminal will show the respective characters on the other. 
 
