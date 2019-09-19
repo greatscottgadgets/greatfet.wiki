@@ -29,7 +29,7 @@ The debug ring-buffer persists across soft resets (including e.g. firmware flash
 `gf.apis.debug.peek` and `gf.apis.debug.poke` can also be used to read from and write to raw memory addresses, for advanced debugging.
 
 ## GPIO
-Controls the GPIO peripheral. There is a convenience interface available as `gf.gpio`.
+The GPIO peripheral can be easily controlled from the convenience interface `gf.gpio`.
 
 `gf.gpio.read_pin_state((1, 6))` will read the logic value for GPIO pin 1[6] (pin mappings for peripherals can be found [temporarily here](https://gf.ktemkin.com))
 Likewise `gf.gpio.set_pin_state((1, 6), 0)` can be used to set the same pin to logic low.
@@ -66,6 +66,15 @@ import greatfet
 gf = greatfet.GreatFET()
 data = gf.uart.read()
 gf.uart.write(b"Hello, world!")
+```
+
+## ADC
+
+The analog to digital converter is easily usable from the command line helper tool. Simply running `greatfet adc` will print the voltage on ADC0 (mapped to J2_P5 by default).
+
+In Python, there is an interface for the default ADC configuration as ADC0. To read a single sample:
+```python
+gf.adc.read_samples(1)
 ```
 
 ## I²C
