@@ -25,6 +25,7 @@
 * Stellaria: experimental random number generator
 * Tulip: an awesome blinky neighbor
 * Ursinia: Seeed Grove base
+* Vitis: NFC
 
 # rough ideas
 
