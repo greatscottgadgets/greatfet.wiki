@@ -44,3 +44,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x113  | usb_analysis | functionality for USB analysis e.g. with Rhododendron
 | 0x114  | swra124 | debugging/programming for TI cc111x, cc243x, and cc251x
 | 0x115  | loadables | API for loading and running small firmware extensions
+| 0x116  | clock_gen | clock generation / control
