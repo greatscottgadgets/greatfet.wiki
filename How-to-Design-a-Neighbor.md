@@ -2,7 +2,14 @@ This guide will help you design a neighbor, an add-on board for GreatFET.
 
 # Use the Template
 
-The easiest way to get started is to copy the [neighbor-template](https://github.com/greatfet-hardware/neighbor-template) and use KiCad to edit the design.  The template is a four layer PCB, so you may want to delete the inner two layers under Layer Setup to make a two layer neighbor.
+The easiest way to get started is to use the [neighbor-template](https://github.com/greatfet-hardware/neighbor-template) with KiCad to edit the design.  Clone the neighbor-template repository locally:
+```
+git clone https://github.com/greatfet-hardware/neighbor-template.git
+```
+
+Then in KiCad select File->New->Project from Template.  In the Project Template Selector click the User Templates tab and then click the Browse button.  In the file browser select the neighbor-template directory.  A GreatFET Neighbor icon should now appear in the Project Template Selector.  Click that icon and then OK.
+
+There are some optional elements in the template that you may wish to delete.  The template is a four layer PCB, so you may wish to change it to two layers under Board Setup.
 
 #  Required Elements
 
