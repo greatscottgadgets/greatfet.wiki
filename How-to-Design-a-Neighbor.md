@@ -37,6 +37,14 @@ A third cue is the bonus row (J7).  Even if you don't need the bonus row, keep J
 
 Last, orient any major text in the same way as the title text on GreatFET.
 
+# Neighbor Identification
+
+It is neighborly to enable automated detection of your neighbor.  We like I2C for this because any number of neighbors can be detected over the same pair of I2C pins without conflict.  If you have a use for an I/O expander or other I2C device on your neighbor, configure it with a unique address and reserve that address on the [I2C Registry](I2C-Registry).  Document your I2C address in 7-bit format even if the datasheet for your I2C part uses 8-bit format.
+
+If you don't have a use for any particular I2C function, consider using an I2C EEPROM for identification.  We've added one to the template to make this easy.  This will allow your neighbor to participate in our scheme for identifying multiple neighbors that all share an I2C address on their EEPROMs.
+
+The EEPROM is optional; you can remove it if you don't want it.  In most of our designs we have removed the EEPROM and instead have used another I2C device with a unique address.  If you're not sure whether or not you want to keep the EEPROM in your design, we suggest that you do.  You can always choose to not populate it.
+
 # Making Your Neighbor Extra-neighborly
 
 An extra-neighborly neighbor is stackable and allows the user maximum flexibility and hackability.  Even if you haven't thought of an application that would require stacking of your neighbor with other neighbors, install stackable headers if you can.
@@ -49,4 +57,4 @@ Solder jumpers can also be used to provide alternative pin selections for any pi
 
 If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  See [Crocus](https://github.com/greatfet-hardware/crocus) for an example.
 
-Use no more power than you need.  Stacked neighbors may only draw a total of 150 mA from the 3.3 V supply, so a power hungry neighbor may be incompatible.
+Use no more power than you need.  Stacked neighbors may only draw a total of 150 mA from the 3.3 V supply, so a power hungry neighbor may be incompatible.  We like to add a voltage regulator to neighbors that can draw more than 50 mA.  Also don't draw current when you don't need it.  A great option is providing the ability to switch on and off a voltage regulator or load switch from an I2C I/O expander.
