@@ -24,7 +24,7 @@
 * Rhododendron: Hi-Speed USB passive sniffer
 * Stellaria: experimental random number generator
 * Tulip: an awesome blinky neighbor
-* Ursinia: Seeed Grove base
+* [Ursinia](https://github.com/greatfet-hardware/ursinia): Grove base
 * Vitis: NFC
 
 # rough ideas
