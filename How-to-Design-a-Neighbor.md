@@ -7,9 +7,9 @@ The easiest way to get started is to use the [neighbor-template](https://github.
 git clone https://github.com/greatfet-hardware/neighbor-template.git
 ```
 
-Then in KiCad select File->New->Project from Template.  In the Project Template Selector click the User Templates tab and then click the Browse button.  In the file browser select the neighbor-template directory.  A GreatFET Neighbor icon should now appear in the Project Template Selector.  Click that icon and then OK.
+Then in KiCad select File->New->Project from Template.  In the Project Template Selector click the User Templates tab and then click the Browse button.  In the file browser select the neighbor-template directory.  Two GreatFET Neighbor icons should now appear in the Project Template Selector.  Select either the two-layer template or the four-layer template and click OK.
 
-There are some optional elements in the template that you may wish to delete.  The template is a four layer PCB, so you may wish to change it to two layers under Board Setup.
+There are some optional elements in the template that you may wish to delete.
 
 #  Required Elements
 
