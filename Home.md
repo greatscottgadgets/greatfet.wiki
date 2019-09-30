@@ -25,9 +25,9 @@ Many GreatFET functions are available for use through some handy command-line to
 
 Even more functions are possible through the Python interface.
 
-* Using our high-level Python APIs [forthcoming]
+* Using our high-level Python interfaces [forthcoming]
 * Using our low-level APIs  [forthcoming]
-    * Classes and Verbs from the host perspective [forthcoming]
+    * [Classes and Verbs from the host perspective](Using-GreatFET-APIs)
 
 # Writing Firmware for GreatFET
 
