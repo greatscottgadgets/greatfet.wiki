@@ -43,24 +43,25 @@ $ greatfet logic -p out.sr -f 2M -n 4
 This will sample 4 channels at 2MSPS, and output a Sigrok-compatible file as `out.sr`.
 
 The default pin mappings are as follows:
-channel | pin
------------------
-0       | J1_P4  
-1       | J1_P6  
-2       | J1_P28  
-3       | J1_P30  
-4       | J2_P36  
-5       | J2_P34  
-6       | J2_P33  
-7       | J1_P7  
-8       | J1_P34  
-9       | J2_P9  
-10      | J1_P25  
-11      | J1_P32  
-12      | J1_P31  
-13      | J2_P3  
-14      | J1_P3  
-15      | J1_P5  
+
+| Channel | Pin    
+|---------|--------
+| 0       | J1_P4  
+| 1       | J1_P6  
+| 2       | J1_P28 
+| 3       | J1_P30 
+| 4       | J2_P36 
+| 5       | J2_P34 
+| 6       | J2_P33 
+| 7       | J1_P7  
+| 8       | J1_P34 
+| 9       | J2_P9  
+| 10      | J1_P25 
+| 11      | J1_P32 
+| 12      | J1_P31 
+| 13      | J2_P3  
+| 14      | J1_P3  
+| 15      | J1_P5  
 
 ## Pattern Generator
 
