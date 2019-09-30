@@ -11,6 +11,7 @@
 * [Foxglove](https://github.com/greatfet-hardware/foxglove): advanced level shifting and probing  (support for +/- 12v would be awesome...)
 * [Gladiolus](https://github.com/greatfet-hardware/gladiolus): IR
 * Heliopsis: googly eyes
+* Hydrangea: NFC
 * [Indigo](Indigo): ChipWhisperer 20-Pin Connector + Voltage Glitching
 * [Jasmine](https://github.com/greatfet-hardware/jasmine): Lithium Polymer battery pack/charger
 * [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
@@ -25,7 +26,6 @@
 * Stellaria: experimental random number generator
 * Tulip: an awesome blinky neighbor
 * [Ursinia](https://github.com/greatfet-hardware/ursinia): Grove base
-* Vitis: NFC
 
 # rough ideas
 
