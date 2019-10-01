@@ -65,7 +65,7 @@ The default pin mappings are as follows:
 
 ## Pattern Generator
 
-For generating logic patterns. Has a command-line helper. For example:
+Pattern generation functionality can be done from the command-line helper. For example:
 ```sh
 $ greatfet pattern counter -n 1K -w 8
 ```
