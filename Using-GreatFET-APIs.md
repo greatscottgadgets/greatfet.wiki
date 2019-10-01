@@ -28,7 +28,25 @@ The debug ring-buffer persists across soft resets (including e.g. firmware flash
 
 `gf.apis.debug.peek` and `gf.apis.debug.poke` can also be used to read from and write to raw memory addresses, for advanced debugging.
 
+## LED
+
+LEDs are a simple place to start. GreatFET Azalea has 4 LEDs, though LED 1 blinks on and off periodically as a "heartbeat" by default. *Note that the LEDs are 1-indexed!*
+
+There is a convenience interface in Python:
+```python
+gf.leds[2].on()
+gf.leds[2].off()
+gf.leds[2].toggle()
+```
+As well as a command-line helper tool.
+```sh
+$ greatfet led --on 2
+$ greatfet led --off 2
+$ greatfet led -t 2
+```
+
 ## GPIO
+
 The GPIO peripheral can be easily controlled from the convenience interface `gf.gpio`.
 
 `gf.gpio.read_pin_state((1, 6))` will read the logic value for GPIO pin 1[6] (pin mappings for peripherals can be found [temporarily here](https://gf.ktemkin.com))
@@ -81,8 +99,6 @@ If you happen to have a USB-serial converter handy, then you can test it out by 
 
 Naturally, all of the same functionality can be used from Python via the `uart` interface:
 ```python
-import greatfet
-gf = greatfet.GreatFET()
 data = gf.uart.read()
 gf.uart.write(b"Hello, world!")
 ```
