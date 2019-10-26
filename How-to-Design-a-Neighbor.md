@@ -2,14 +2,16 @@ This guide will help you design a neighbor, an add-on board for GreatFET.
 
 # Use a Template
 
-The easiest way to get started is to use a neighbor template with KiCad to edit the design.  Clone the [neighbor-template](https://github.com/greatfet-hardware/neighbor-template) repository locally:
+The easiest way to get started is to use a neighbor template with [KiCad](http://www.kicad-pcb.org/) to edit the design.  Clone the [neighbor-template](https://github.com/greatfet-hardware/neighbor-template) repository locally:
 ```
 git clone https://github.com/greatfet-hardware/neighbor-template.git
 ```
 
-Then in KiCad select File->New->Project from Template.  In the Project Template Selector click the User Templates tab and then click the Browse button.  In the file browser select the neighbor-template directory.  Two GreatFET Neighbor icons should now appear in the Project Template Selector.  Select either the two-layer template or the four-layer template depending on how many copper layers you would like your PCB to have and click OK.
+Then in KiCad select File > New > Project from Template.  In the Project Template Selector click the User Templates tab and then click the Browse button.  In the file browser select the neighbor-template directory.  Two GreatFET Neighbor icons should now appear in the Project Template Selector.  Select either the two-layer template or the four-layer template depending on how many copper layers you would like your PCB to have and click OK.
 
-There are some optional elements in the template that you may wish to delete.
+Type a name for your project and have fun designing it!  In the schematic editor you will see some components that have already been added for you.  Some of these are required (see below), and others are optional elements that you may wish to delete.  Pay attention to the various tips below while you work on your design.
+
+If this is your first time using KiCad, you may wish to go through [Getting to Blinky](https://contextualelectronics.com/courses/getting-to-blinky/) or one of the other [KiCad tutorials](http://kicad-pcb.org/help/tutorials/) before editing your neighbor.
 
 #  Required Elements
 
@@ -23,7 +25,7 @@ You may power your neighbor from the 3.3 V supply (VCC) provided by the GreatFET
 
 # Bonus Row
 
-The bonus row of pins (J7) is not required.  Design your neighbor without the bonus row if you can.  However, you may wish to keep J7 as an unpopulated header anyway (see Orientation below).
+The bonus row of pins (J7) is not required.  Design your neighbor without using bonus row pins if you can.  However, you may wish to keep J7 as an unpopulated header anyway (see Orientation below).
 
 # Orientation
 
