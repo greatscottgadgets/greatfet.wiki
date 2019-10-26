@@ -59,4 +59,24 @@ Solder jumpers can also be used to provide alternative pin selections for any pi
 
 If your neighbor uses SPI as its primary interface, consider ways to avoid conflicts with your chip select pin.  One way would be to use an I2C I/O expander for your chip select.  See [Crocus](https://github.com/greatfet-hardware/crocus) for an example.
 
-Use no more power than you need.  Stacked neighbors may only draw a total of 150 mA from the 3.3 V supply, so a power hungry neighbor may be incompatible.  We like to add a voltage regulator to neighbors that can draw more than 50 mA.  Also don't draw current when you don't need it.  A great option is providing the ability to switch on and off a voltage regulator or load switch from an I2C I/O expander.
+Use no more power than you need.  Stacked neighbors may only draw a total of 150 mA from the 3.3 V supply, so a power hungry neighbor may be incompatible with other neighbors.  We like to add a voltage regulator to neighbors that can draw more than 50 mA.  Also don't draw current when you don't need it.  A great option is providing the ability to switch on and off a voltage regulator or load switch from an I2C I/O expander.
+
+Provide a way to power down or disable your neighbor so that it does not draw power or unnecessarily load I/O pins while it is not in use.  Two neighbors that are not compatible for simultaneous use may still be compatible if only one is enabled at a time by software.
+
+Do not load analog pins when you don't need to.  There is a very limited number of ADC/DAC pins, so conflicts are quite likely.  It may make sense to use a small analog switch to enable or disable a connection to one of these pins.  See [Jasmine](https://github.com/greatfet-hardware/jasmine) for an example.  Another option is to provide your own ADC or DAC.  This can be a good option if you expect your neighbor to use the analog function 100% of the time.  See [Gladiolus](https://github.com/greatfet-hardware/gladiolus) for an example of both.
+
+Break out all your pins.  If your neighbor has a component with unused pins, break them out to test points or unpopulated headers so that future people can experiment with them if desired.
+
+# Pin Selection
+
+Choosing which pins (on J1, J2, and J7) to use for your neighbor can be a tricky process because there are so many options!  These tips can help:
+
+<img src="https://hackaday.com/wp-content/uploads/2019/06/GreatFET-pinout-sticker.jpg" alt="GreatFET One pinout sticker" width="500">
+
+* If your neighbor uses a common function such as I2C or SPI that is labeled on the [GreatFET One pinout sticker](https://hackaday.com/2019/07/02/hands-on-greatfet-is-an-embedded-tool-that-does-it-all/greatfet-pinout-sticker/), use the pins suggested by the sticker.
+  * exception: The default SSEL (SPI slave select) can be used by only one SPI slave at a time.  It is labeled on the sticker so that people plugging in an external device have an easy-to-find default.  You should use some other GPIO pin or a pin controlled by an I2C I/O expander for this function.
+  * exception: The default ADC/DAC pin can be used by only one analog circuit at a time.  It is similarly labeled for external use.  Avoid using it for your neighbor unless you expect it to be used sparingly and you provide a way to switch off loading of that pin.
+* Avoid using pins on the sticker for functions other than the use labeled on the sticker.  For example, you could use J1 pin 40 for GPIO instead of for SPI MISO, but doing so would be a poor practice because other users and neighbor designers will expect that pin to be available for its MISO function.
+* If your neighbor requires high speed parallel streaming with up to 16 pins, the SGPIO peripheral is probably your best choice.  There are various SGPIO pins available, but we have defined a set of default pin assignments (shown on the sticker and used by [greatfet logic](greatfet_logic)) for 8-pin interfaces.  Be aware that you will probably not be able to use SGPIO simultaneously with another neighbor using SGPIO.
+* Use the pinout tables in the [Azalea](https://github.com/greatfet-hardware/azalea) README file (hint: clone the repository and view the file locally) or this [interactive table](http://gf.ktemkin.com/) to find pins that have functions you require.
+* If there is a neighbor that you specifically hope will be compatible with your neighbor, check its documentation and design files to find out what pins it uses.
