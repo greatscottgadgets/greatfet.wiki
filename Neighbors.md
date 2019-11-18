@@ -4,6 +4,7 @@
 * [Crocus](https://github.com/greatfet-hardware/crocus): nRF24L01+
 * [Daffodil](https://github.com/greatfet-hardware/daffodil): through-hole prototyping
 * [Scorzonera](https://github.com/miek/scorzonera): interface for FLIR PM-series thermal cameras (AM7969 & RS232)
+* [Spot](https://github.com/straithe/NeighbourSpotHardware): a chonky indicator LED
 
 # some progress made
 
