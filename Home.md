@@ -14,12 +14,13 @@ We call expansion boards for GreatFET "neighbors".
 
 # Using GreatFET
 
-Check out the new [GreatFET Tutorials](https://greatscottgadgets.github.io/greatfet-tutorials/)!
-
 Many GreatFET functions are available for use through some handy command-line tools.
 
 * [greatfet_i2c](greatfet_i2c)
 * [greatfet_logic](greatfet_logic)
+
+# Tutorials
+Check out the new Great Scott Gadgets [GreatFET Tutorials](https://greatscottgadgets.github.io/greatfet-tutorials/)!
 
 # Programming with GreatFET
 
