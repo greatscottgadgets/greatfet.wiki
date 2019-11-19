@@ -44,10 +44,9 @@ local_blocks_path = /home/user/.local/lib/python3.8/site-packages/greatfet/gnura
 If you want to have multiple entries, here -- for example, if existing entries are already present -- you can separate multiple paths using colons, similar to Linux paths:
 
 ```
-```
 [grc]
 local_blocks_path = /home/user/.local/lib/python3.8/site-packages/greatfet/gnuradio:/home/user/my_blocks
 ```
 
-
+The next time you start GRC, you should see new headings (e.g. `SDIR` and `Software Defined Everything`) in your list of available blocks.
 
