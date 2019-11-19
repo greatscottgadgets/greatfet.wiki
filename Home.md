@@ -19,6 +19,10 @@ Many GreatFET functions are available for use through some handy command-line to
 * [greatfet_i2c](greatfet_i2c)
 * [greatfet_logic](greatfet_logic)
 
+You can also use external utilities with GreatFET:
+
+* [Using GreatFET with GNURadio](GreatFET-and-GNURadio)
+
 # Tutorials
 Check out the new Great Scott Gadgets [GreatFET Tutorials](https://greatscottgadgets.github.io/greatfet-tutorials/)!
 
