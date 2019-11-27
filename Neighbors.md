@@ -17,9 +17,10 @@
 * [Jasmine](https://github.com/greatfet-hardware/jasmine): Lithium Polymer battery pack/charger
 * [Kniphofia](Kniphofia): iCE40 FPGA capable of remapping neighbor pins
 * [Lily](https://github.com/greatfet-hardware/lily): RF power detector
+* [Lucky Bamboo](https://github.com/greatfet-hardware/luckybamboo): quadruple 2.4 GHz ADF7242 transceiver for monitoring Bluetooth LE advertising channels
 * Magnolia: TDR, dual ethernet (LAN tap)
 * Narcissus: a jig for testing GreatFET One
-* [Lucky Bamboo](https://github.com/greatfet-hardware/luckybamboo): quadruple 2.4 GHz ADF7242 transceiver for monitoring Bluetooth LE advertising channels
+
 * [Orchid](Orchid): Breakout board for common hardware hacking interfaces
 * [Peony](Peony): SDR based on AT86RF215IQ
 * [Quince](https://github.com/greatfet-hardware/quince): 2.4 GHz SDR using 1 bit ADC over SGPIO
