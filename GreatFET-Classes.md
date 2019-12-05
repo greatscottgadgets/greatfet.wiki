@@ -46,3 +46,4 @@ Each class is identified by a unique __32-bit integer__. Each verb is identified
 | 0x115  | loadables | API for loading and running small firmware extensions
 | 0x116  | clock_gen | clock generation / control
 | 0x117  | benchmarking | measurement of GreatFET communications and functions
+| 0x118  | can | functionality for communication over CAN
