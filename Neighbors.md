@@ -60,3 +60,4 @@
 * energy harvesting (buck/boost)
 * USB Type-C power delivery, accessory mode, alternate mode breakout/sniff/hack
 * weather station
+* zero insertion force neighbor
