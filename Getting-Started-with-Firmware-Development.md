@@ -4,6 +4,7 @@ Here's some quick info for people with GreatFETs who want to get started with fi
 To get started, you will need to install the dependencies:
 ```
 sudo apt-get install gcc-arm-none-eabi libnewlib-arm-none-eabi cmake make dfu-util python-setuptools python-yaml
+pip install pyyaml
 ```
 
 Acquire the code by cloning the repository:
