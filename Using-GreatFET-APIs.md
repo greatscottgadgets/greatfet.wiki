@@ -125,6 +125,24 @@ $ greatfet dac 2.5
 Both will set the DAC to ~2.5 volts.
 
 
+## SWRA124/Chipcon
+
+This class is used to debug microcontrollers implementing the CC1110/CC2430/CC2510 debug interface described in SWRA124.
+
+The Chipcon debugging functionality is currently easiest using the programmer in Python (there will be a command-line utility in the future).
+```python
+cc = gf.create_programmer('chipcon')
+
+# `debug_init` must be called before any debugging can happen.
+cc.debug_init()
+
+# Read the entire flash (for a 32k flash).
+flash = cc.read_flash(start_address=0, length=32 * 1024)
+
+# Reprogram the flash.
+cc.program_flash(flash, erase=True, verify=True)
+```
+
 ## I²C
 Class for communication over I²C buses. Can be used from Python, e.g. `gf.i2c.scan()`, or with the command-line helper, e.g. `gf i2c --scan`.
 
