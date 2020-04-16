@@ -51,10 +51,10 @@ Transmits bytes '0x01', '0x02', and '0x03' to an I2C device with address 0x20 (C
 
 ## API 
 
-  * [I2CDevice(GreatFET, address)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_device.py#L8) - class representation of an I2C device that can send/receive data over the GreatFET I2C bus using the given address  
-  * [I2CBus(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L8) - class representation of a GreatFET I2C bus  
-  * [attach_device(I2CDevice)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L41) - attaches a given I2C device to this bus.  
-  * [read(address, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L54) - reads data from the I2C bus.
-  * [write(address, data)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L81) - writes data to the I2C bus.
-  * [transmit(address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L99) - wrapper function for back to back TX/RX.
-  * [scan()](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/peripherals/i2c_bus.py#L117) - TX/RX over the I2C bus, and receives ACK/NAK in response for valid/invalid addresses.
+  * [I2CDevice(GreatFET, address)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/interfaces/i2c_device.py#L8) - class representation of an I2C device that can send/receive data over the GreatFET I2C bus using the given address  
+  * [I2CBus(GreatFET)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/interfaces/i2c_bus.py#L8) - class representation of a GreatFET I2C bus  
+  * [attach_device(I2CDevice)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/interfaces/i2c_bus.py#L41) - attaches a given I2C device to this bus.  
+  * [read(address, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/interfaces/i2c_bus.py#L54) - reads data from the I2C bus.
+  * [write(address, data)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/interfaces/i2c_bus.py#L81) - writes data to the I2C bus.
+  * [transmit(address, data, receive_length)](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/interfaces/i2c_bus.py#L99) - wrapper function for back to back TX/RX.
+  * [scan()](https://github.com/greatscottgadgets/greatfet/blob/master/host/greatfet/interfaces/i2c_bus.py#L117) - TX/RX over the I2C bus, and receives ACK/NAK in response for valid/invalid addresses.
