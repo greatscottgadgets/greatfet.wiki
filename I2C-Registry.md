@@ -8,6 +8,7 @@ address   | R/W | neighbor
 0x02      |     | reserved, different bus formats
 0x03      |     | reserved, future purposes
 0x04-0x07 |     | reserved, high speed controller code
+0x10-0x11 |     | Violet
 0x18-0x1f |     | Operacake (HackRF add-on in optional neighbor mode)
 0x27      |     | [Crocus](https://github.com/greatfet-hardware/crocus)
 0x21      |     | [Foxglove](https://github.com/greatfet-hardware/foxglove)
