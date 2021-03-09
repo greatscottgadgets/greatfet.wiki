@@ -129,7 +129,13 @@ Both will set the DAC to ~2.5 volts.
 
 This class is used to debug microcontrollers implementing the CC1110/CC2430/CC2510 debug interface described in SWRA124.
 
-The Chipcon debugging functionality is currently easiest using the programmer in Python (there will be a command-line utility in the future).
+For simple dumping and flashing of firmware, it is easiest to use the command line utility:
+```sh
+$ greatfet chipcon --read firmware.bin --length 0x8000
+$ greatfet chipcon --write firmware.bin
+```
+
+The same functionality, as well as more advanced functionality, can be accessed programmatically through the Python API:
 ```python
 cc = gf.create_programmer('chipcon')
 
