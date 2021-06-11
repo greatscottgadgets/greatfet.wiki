@@ -111,7 +111,6 @@ In Python, there is an interface for the default ADC configuration as ADC0. To r
 ```python
 gf.adc.read_samples(1)
 ```
-The 10-bit digital to analog converter has a command line helper too, with `greatfet dac -S <value>`. Note that the value must be the number to set the DAC too, not a voltage. For example, `greatfet dac -S 512` will set the DAC to ~1.6 volts.
 
 ## DAC
 
