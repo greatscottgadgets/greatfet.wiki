@@ -28,6 +28,7 @@
 * Stellaria: experimental random number generator
 * Tulip: an awesome blinky neighbor
 * [Ursinia](https://github.com/greatfet-hardware/ursinia): Grove base
+* Wallflower: HDMI switch neighbor
 
 # rough ideas
 
